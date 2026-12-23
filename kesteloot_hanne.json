@@ -1,0 +1,142 @@
+{
+  "vinylTurntable": {
+    "sku": "TT-VX30",
+    "name": "Groove VX-30 Belt Drive Turntable",
+    "manufacturer": "Auralis Audio",
+    "slogan": "Warm sound, one record at a time.",
+    "about": "A belt driven turntable with a carbon fibre tonearm and a pre-installed moving magnet cartridge. It has a built-in switchable phono preamp so you can plug it into powered speakers directly. Bluetooth output lets you stream your records to wireless headphones.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 349,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.6,
+      "numberOfReviews": 318
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "bluetooth",
+      "belt drive",
+      "phono preamp"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Antwerp",
+      "quantity": 57
+    },
+    "delivery": {
+      "cost": 9.9,
+      "days": 3,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 30,
+        "stock": 14
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 33
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#EDEBE6",
+        "priceDelta": 0,
+        "stock": 10
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Elliptical",
+        "stock": 57
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 20
+      },
+      {
+        "id": "gold",
+        "name": "Reference MC cartridge",
+        "price": 189,
+        "stylus": "Line contact",
+        "stock": 6
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.15 %",
+      "signalToNoise": "> 70 dB",
+      "tonearmLength": "8.5 inch",
+      "bluetooth": "5.0 aptX",
+      "outputs": "RCA line / phono",
+      "weight": "4.6 kg"
+    },
+    "keyFeatures": [
+      "Switchable phono preamp",
+      "Auto-lift at end of record",
+      "Detachable dust cover",
+      "Isolation feet reduce vibration"
+    ],
+    "imageHints": [
+      "turntable playing vinyl record",
+      "walnut record player close up",
+      "record collection shelf"
+    ],
+    "setup": {
+      "minutes": 10,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Felt slipmat",
+      "Dust cover",
+      "Power adapter 12 V",
+      "RCA cable 1.2 m",
+      "Counterweight",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  }
+}

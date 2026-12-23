@@ -1,0 +1,1485 @@
+[
+  {
+    "sku": "TT-VX30",
+    "name": "Groove VX-30 Belt Drive Turntable",
+    "manufacturer": "Auralis Audio",
+    "slogan": "Warm sound, one record at a time.",
+    "about": "A belt driven turntable with a carbon fibre tonearm and a pre-installed moving magnet cartridge. It has a built-in switchable phono preamp so you can plug it into powered speakers directly. Bluetooth output lets you stream your records to wireless headphones.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 349,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.6,
+      "numberOfReviews": 318
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "bluetooth",
+      "belt drive",
+      "phono preamp"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Antwerp",
+      "quantity": 57
+    },
+    "delivery": {
+      "cost": 9.9,
+      "days": 3,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 30,
+        "stock": 14
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 33
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#EDEBE6",
+        "priceDelta": 0,
+        "stock": 10
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Elliptical",
+        "stock": 57
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 20
+      },
+      {
+        "id": "gold",
+        "name": "Reference MC cartridge",
+        "price": 189,
+        "stylus": "Line contact",
+        "stock": 6
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.15 %",
+      "signalToNoise": "> 70 dB",
+      "tonearmLength": "8.5 inch",
+      "bluetooth": "5.0 aptX",
+      "outputs": "RCA line / phono",
+      "weight": "4.6 kg"
+    },
+    "keyFeatures": [
+      "Switchable phono preamp",
+      "Auto-lift at end of record",
+      "Detachable dust cover",
+      "Isolation feet reduce vibration"
+    ],
+    "imageHints": [
+      "turntable playing vinyl record",
+      "walnut record player close up",
+      "record collection shelf"
+    ],
+    "setup": {
+      "minutes": 10,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Felt slipmat",
+      "Dust cover",
+      "Power adapter 12 V",
+      "RCA cable 1.2 m",
+      "Counterweight",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-RS70",
+    "name": "Retro Spin RS-70 Suitcase Player",
+    "manufacturer": "Vinylux",
+    "slogan": "Pack your records, take the party along.",
+    "about": "A portable suitcase record player wrapped in vinyl leatherette with brass corners. Two built-in stereo speakers mean you only need a socket and a record. Bluetooth input lets you play music from your phone through the same speakers when the platter is resting.",
+    "categories": [
+      "Audio",
+      "Portable Players"
+    ],
+    "price": {
+      "list": 129,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.1,
+      "numberOfReviews": 512
+    },
+    "labels": [
+      "vinyl",
+      "portable",
+      "bluetooth",
+      "built-in speakers",
+      "belt drive"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Ghent",
+      "quantity": 39
+    },
+    "delivery": {
+      "cost": 6.9,
+      "days": 2,
+      "insured": false
+    },
+    "plinthFinishes": [
+      {
+        "name": "Burnt Orange",
+        "hex": "#C8551B",
+        "priceDelta": 0,
+        "stock": 18
+      },
+      {
+        "name": "Avocado Green",
+        "hex": "#6B7B3A",
+        "priceDelta": 0,
+        "stock": 12
+      },
+      {
+        "name": "Mustard Yellow",
+        "hex": "#D4A017",
+        "priceDelta": 0,
+        "stock": 9
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included ceramic cartridge",
+        "price": 0,
+        "stylus": "Conical",
+        "stock": 39
+      },
+      {
+        "id": "red",
+        "name": "Upgrade MM cartridge",
+        "price": 39,
+        "stylus": "Elliptical",
+        "stock": 15
+      }
+    ],
+    "careBundle": {
+      "title": "Travel Care Kit",
+      "discountPercent": 25,
+      "contents": [
+        {
+          "item": "Microfibre cleaning cloth",
+          "retail": 5
+        },
+        {
+          "item": "Record brush",
+          "retail": 8
+        },
+        {
+          "item": "Outer sleeves (10)",
+          "retail": 7.5
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3, 45 and 78 RPM",
+      "wowAndFlutter": "< 0.35 %",
+      "signalToNoise": "> 50 dB",
+      "tonearmLength": "7 inch",
+      "bluetooth": "5.0 input",
+      "outputs": "RCA line / headphone jack",
+      "weight": "2.8 kg"
+    },
+    "keyFeatures": [
+      "Two built-in stereo speakers",
+      "Three playback speeds",
+      "Carry handle and latch",
+      "Headphone output"
+    ],
+    "imageHints": [
+      "suitcase record player open",
+      "orange portable turntable picnic",
+      "vintage vinyl on a rug"
+    ],
+    "setup": {
+      "minutes": 2,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Suitcase player",
+      "Power adapter 5 V",
+      "45 RPM adapter",
+      "Spare stylus",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-DD1200",
+    "name": "Pulse DD-1200 Direct Drive DJ Turntable",
+    "manufacturer": "Mixwell Pro",
+    "slogan": "High torque for the late-night set.",
+    "about": "A heavy direct drive deck built for mixing and scratching. The high-torque motor reaches full speed in a fraction of a second and the pitch fader gives you plus or minus 8 or 16 percent. The S-shaped tonearm and die-cast platter keep the needle in the groove when the bass hits.",
+    "categories": [
+      "Audio",
+      "DJ Turntables"
+    ],
+    "price": {
+      "list": 499,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.7,
+      "numberOfReviews": 204
+    },
+    "labels": [
+      "vinyl",
+      "dj",
+      "direct drive",
+      "pitch control",
+      "high torque"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Antwerp",
+      "quantity": 37
+    },
+    "delivery": {
+      "cost": 0,
+      "days": 3,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 25
+      },
+      {
+        "name": "Chrome Silver",
+        "hex": "#BFC1C2",
+        "priceDelta": 20,
+        "stock": 12
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "No cartridge (headshell only)",
+        "price": 0,
+        "stylus": "None",
+        "stock": 37
+      },
+      {
+        "id": "red",
+        "name": "DJ scratch cartridge",
+        "price": 59,
+        "stylus": "Spherical",
+        "stock": 22
+      },
+      {
+        "id": "gold",
+        "name": "DJ club cartridge pair",
+        "price": 129,
+        "stylus": "Spherical",
+        "stock": 8
+      }
+    ],
+    "careBundle": {
+      "title": "DJ Essentials Kit",
+      "discountPercent": 15,
+      "contents": [
+        {
+          "item": "Slipmat pair",
+          "retail": 18
+        },
+        {
+          "item": "Replacement stylus",
+          "retail": 34
+        },
+        {
+          "item": "Stylus brush",
+          "retail": 6
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3, 45 and 78 RPM",
+      "wowAndFlutter": "< 0.1 %",
+      "signalToNoise": "> 78 dB",
+      "tonearmLength": "9 inch",
+      "bluetooth": "None",
+      "outputs": "RCA phono / ground",
+      "weight": "11.2 kg"
+    },
+    "keyFeatures": [
+      "High-torque direct drive motor",
+      "Pitch range of 8 and 16 percent",
+      "Reverse play",
+      "Target light"
+    ],
+    "imageHints": [
+      "dj turntable in club light",
+      "hand scratching vinyl record",
+      "two turntables and a mixer"
+    ],
+    "setup": {
+      "minutes": 15,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 3,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Rubber slipmat",
+      "Dust cover",
+      "Headshell",
+      "Counterweight",
+      "Power cable",
+      "RCA cable 1.5 m",
+      "Manual"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-HF500",
+    "name": "Heritage HF-500 Audiophile Turntable",
+    "manufacturer": "Auralis Audio",
+    "slogan": "Hear every breath between the notes.",
+    "about": "The Heritage sits on a solid wood plinth with a 5 kg acrylic platter that kills resonance. A separate motor pod drives the platter with a silicone belt, and the gimbal tonearm tracks heavy and light cartridges alike. Built for listeners who want to sit down and play an album from start to finish.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 899,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.9,
+      "numberOfReviews": 87
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "audiophile",
+      "belt drive",
+      "acrylic platter"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Brussels",
+      "quantity": 19
+    },
+    "delivery": {
+      "cost": 0,
+      "days": 5,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 0,
+        "stock": 9
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5A2A22",
+        "priceDelta": 60,
+        "stock": 4
+      },
+      {
+        "name": "Teak",
+        "hex": "#9A6233",
+        "priceDelta": 40,
+        "stock": 6
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Elliptical",
+        "stock": 19
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 11
+      },
+      {
+        "id": "gold",
+        "name": "Reference MC cartridge",
+        "price": 189,
+        "stylus": "Line contact",
+        "stock": 5
+      }
+    ],
+    "careBundle": {
+      "title": "Audiophile Care Kit",
+      "discountPercent": 10,
+      "contents": [
+        {
+          "item": "Record cleaning fluid 250 ml",
+          "retail": 19
+        },
+        {
+          "item": "Digital stylus force gauge",
+          "retail": 29
+        },
+        {
+          "item": "Bubble spirit level",
+          "retail": 9
+        },
+        {
+          "item": "Rice paper inner sleeves (50)",
+          "retail": 24
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.06 %",
+      "signalToNoise": "> 80 dB",
+      "tonearmLength": "9 inch",
+      "bluetooth": "None",
+      "outputs": "RCA phono",
+      "weight": "12.5 kg"
+    },
+    "keyFeatures": [
+      "Separate motor pod",
+      "5 kg acrylic platter",
+      "Gimbal bearing tonearm",
+      "Adjustable spiked feet"
+    ],
+    "imageHints": [
+      "wooden turntable in living room",
+      "acrylic platter close up",
+      "listening room with speakers"
+    ],
+    "setup": {
+      "minutes": 30,
+      "toolsNeeded": true
+    },
+    "legal": {
+      "warrantyYears": 5,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Plinth",
+      "Acrylic platter",
+      "Motor pod",
+      "Silicone belt",
+      "Tonearm counterweight",
+      "Spiked feet",
+      "Power supply",
+      "Setup guide"
+    ],
+    "compatibleFormats": [
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-SN20",
+    "name": "Sunset SN-20 Bluetooth Turntable",
+    "manufacturer": "Vinylux",
+    "slogan": "Your first record player, done right.",
+    "about": "A friendly entry-level turntable with a real counterweighted tonearm, so your records are played gently. It has a phono preamp on board and sends your music over Bluetooth to a speaker in another room. The curved plinth is a nod to the hi-fi furniture of the seventies.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 199,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.4,
+      "numberOfReviews": 641
+    },
+    "labels": [
+      "vinyl",
+      "bluetooth",
+      "belt drive",
+      "phono preamp",
+      "beginner"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Ghent",
+      "quantity": 68
+    },
+    "delivery": {
+      "cost": 6.9,
+      "days": 2,
+      "insured": false
+    },
+    "plinthFinishes": [
+      {
+        "name": "Teak",
+        "hex": "#9A6233",
+        "priceDelta": 20,
+        "stock": 21
+      },
+      {
+        "name": "Burnt Orange",
+        "hex": "#C8551B",
+        "priceDelta": 0,
+        "stock": 30
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#EDEBE6",
+        "priceDelta": 0,
+        "stock": 17
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Conical",
+        "stock": 68
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 25
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.25 %",
+      "signalToNoise": "> 60 dB",
+      "tonearmLength": "8 inch",
+      "bluetooth": "5.3",
+      "outputs": "RCA line / phono",
+      "weight": "3.4 kg"
+    },
+    "keyFeatures": [
+      "Counterweighted tonearm",
+      "Built-in phono preamp",
+      "Bluetooth to any speaker",
+      "Auto-stop"
+    ],
+    "imageHints": [
+      "orange record player on sideboard",
+      "sunset light over vinyl",
+      "beginner turntable setup"
+    ],
+    "setup": {
+      "minutes": 8,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Felt slipmat",
+      "Dust cover",
+      "Power adapter 12 V",
+      "RCA cable 1 m",
+      "Counterweight",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-AV90",
+    "name": "Avocado AV-90 Vintage Reissue",
+    "manufacturer": "Kosmos Sound",
+    "slogan": "Straight out of 1974, built for today.",
+    "about": "A faithful reissue of a seventies classic, with a brushed aluminium top plate, wood side panels and a smoked dust cover. Under the vintage looks sits a modern quartz-locked motor that keeps the speed steady. The illuminated strobe dots let you check the speed just like in the old days.",
+    "categories": [
+      "Audio",
+      "Vintage Turntables"
+    ],
+    "price": {
+      "list": 649,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.8,
+      "numberOfReviews": 133
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "vintage",
+      "quartz lock",
+      "direct drive"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Antwerp",
+      "quantity": 26
+    },
+    "delivery": {
+      "cost": 0,
+      "days": 4,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Avocado Green",
+        "hex": "#6B7B3A",
+        "priceDelta": 0,
+        "stock": 11
+      },
+      {
+        "name": "Teak",
+        "hex": "#9A6233",
+        "priceDelta": 0,
+        "stock": 8
+      },
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 30,
+        "stock": 7
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Elliptical",
+        "stock": 26
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 10
+      },
+      {
+        "id": "gold",
+        "name": "Reference MC cartridge",
+        "price": 189,
+        "stylus": "Line contact",
+        "stock": 3
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.08 %",
+      "signalToNoise": "> 74 dB",
+      "tonearmLength": "9 inch",
+      "bluetooth": "None",
+      "outputs": "RCA line / phono",
+      "weight": "8.1 kg"
+    },
+    "keyFeatures": [
+      "Quartz-locked direct drive",
+      "Illuminated strobe",
+      "Smoked hinged dust cover",
+      "Wood side panels"
+    ],
+    "imageHints": [
+      "green seventies turntable",
+      "strobe dots on platter",
+      "retro living room with shag rug"
+    ],
+    "setup": {
+      "minutes": 15,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 3,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Rubber mat",
+      "Smoked dust cover",
+      "Headshell",
+      "Counterweight",
+      "Power cable",
+      "RCA cable 1.2 m",
+      "Manual"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-MX9",
+    "name": "Mixwell MX-9 Scratch Deck",
+    "manufacturer": "Mixwell Pro",
+    "slogan": "Learn the cut, master the crossfade.",
+    "about": "An affordable direct drive deck for DJs who are just starting out. It has a straight tonearm that skips less when you scratch, a pitch fader and a start/stop button within reach of your fingers. Light enough to carry to a friend for a back-to-back session.",
+    "categories": [
+      "Audio",
+      "DJ Turntables"
+    ],
+    "price": {
+      "list": 379,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.3,
+      "numberOfReviews": 159
+    },
+    "labels": [
+      "vinyl",
+      "dj",
+      "direct drive",
+      "straight tonearm",
+      "beginner"
+    ],
+    "stock": {
+      "inStock": false,
+      "warehouse": "Rotterdam",
+      "quantity": 0
+    },
+    "delivery": {
+      "cost": 9.9,
+      "days": 6,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 0
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#EDEBE6",
+        "priceDelta": 0,
+        "stock": 0
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included DJ cartridge",
+        "price": 0,
+        "stylus": "Spherical",
+        "stock": 0
+      },
+      {
+        "id": "red",
+        "name": "DJ scratch cartridge",
+        "price": 59,
+        "stylus": "Spherical",
+        "stock": 0
+      }
+    ],
+    "careBundle": {
+      "title": "DJ Essentials Kit",
+      "discountPercent": 15,
+      "contents": [
+        {
+          "item": "Slipmat pair",
+          "retail": 18
+        },
+        {
+          "item": "Replacement stylus",
+          "retail": 34
+        },
+        {
+          "item": "Stylus brush",
+          "retail": 6
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.15 %",
+      "signalToNoise": "> 65 dB",
+      "tonearmLength": "9 inch",
+      "bluetooth": "None",
+      "outputs": "RCA phono / USB",
+      "weight": "7.4 kg"
+    },
+    "keyFeatures": [
+      "Straight scratch tonearm",
+      "USB output for recording",
+      "Pitch fader",
+      "Reverse play"
+    ],
+    "imageHints": [
+      "white dj turntable bedroom",
+      "beginner dj practising",
+      "vinyl crate next to deck"
+    ],
+    "setup": {
+      "minutes": 12,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Felt slipmat",
+      "Dust cover",
+      "Headshell with cartridge",
+      "Counterweight",
+      "USB cable",
+      "RCA cable 1.5 m",
+      "Manual"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-CR15",
+    "name": "Cruiser CR-15 Portable Player",
+    "manufacturer": "Kosmos Sound",
+    "slogan": "Spin a single wherever the sun shines.",
+    "about": "A small battery-powered record player that fits in a tote bag. The rechargeable battery plays for about six hours and the built-in speaker is loud enough for a picnic or a balcony evening. Close the lid and it doubles as a carry case for a handful of singles.",
+    "categories": [
+      "Audio",
+      "Portable Players"
+    ],
+    "price": {
+      "list": 89,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 3.9,
+      "numberOfReviews": 287
+    },
+    "labels": [
+      "vinyl",
+      "portable",
+      "battery",
+      "built-in speakers",
+      "belt drive"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Ghent",
+      "quantity": 58
+    },
+    "delivery": {
+      "cost": 4.9,
+      "days": 2,
+      "insured": false
+    },
+    "plinthFinishes": [
+      {
+        "name": "Mustard Yellow",
+        "hex": "#D4A017",
+        "priceDelta": 0,
+        "stock": 24
+      },
+      {
+        "name": "Pearl White",
+        "hex": "#EDEBE6",
+        "priceDelta": 0,
+        "stock": 19
+      },
+      {
+        "name": "Burnt Orange",
+        "hex": "#C8551B",
+        "priceDelta": 0,
+        "stock": 15
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included ceramic cartridge",
+        "price": 0,
+        "stylus": "Conical",
+        "stock": 58
+      }
+    ],
+    "careBundle": {
+      "title": "Travel Care Kit",
+      "discountPercent": 25,
+      "contents": [
+        {
+          "item": "Microfibre cleaning cloth",
+          "retail": 5
+        },
+        {
+          "item": "Record brush",
+          "retail": 8
+        },
+        {
+          "item": "Outer sleeves (10)",
+          "retail": 7.5
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3, 45 and 78 RPM",
+      "wowAndFlutter": "< 0.4 %",
+      "signalToNoise": "> 45 dB",
+      "tonearmLength": "6 inch",
+      "bluetooth": "5.0 output",
+      "outputs": "Headphone jack",
+      "weight": "1.6 kg"
+    },
+    "keyFeatures": [
+      "Rechargeable battery (6 hours)",
+      "Built-in speaker",
+      "Bluetooth output",
+      "Lid doubles as record case"
+    ],
+    "imageHints": [
+      "yellow portable record player outdoors",
+      "picnic blanket with records",
+      "small turntable on balcony"
+    ],
+    "setup": {
+      "minutes": 1,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 14
+    },
+    "inTheBox": [
+      "Portable player",
+      "USB-C charging cable",
+      "45 RPM adapter",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-OR33",
+    "name": "Orbit OR-33 Automatic Turntable",
+    "manufacturer": "Auralis Audio",
+    "slogan": "Press play and sit back.",
+    "about": "A fully automatic turntable: one push of the button lifts the arm, sets it down on the first track and returns it at the end of the side. Ideal if you want to protect your records or simply do not want to cue by hand. The built-in phono preamp can be switched off when you own a hi-fi amplifier.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 279,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.5,
+      "numberOfReviews": 402
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "fully automatic",
+      "belt drive",
+      "phono preamp"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Antwerp",
+      "quantity": 50
+    },
+    "delivery": {
+      "cost": 9.9,
+      "days": 3,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 28
+      },
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 30,
+        "stock": 13
+      },
+      {
+        "name": "Chrome Silver",
+        "hex": "#BFC1C2",
+        "priceDelta": 15,
+        "stock": 9
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Elliptical",
+        "stock": 50
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 18
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.12 %",
+      "signalToNoise": "> 68 dB",
+      "tonearmLength": "8.5 inch",
+      "bluetooth": "None",
+      "outputs": "RCA line / phono",
+      "weight": "4.2 kg"
+    },
+    "keyFeatures": [
+      "Fully automatic start and return",
+      "Switchable phono preamp",
+      "Hydraulic cue lift",
+      "Detachable dust cover"
+    ],
+    "imageHints": [
+      "silver automatic turntable",
+      "tonearm lowering onto record",
+      "record sleeve on armchair"
+    ],
+    "setup": {
+      "minutes": 10,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Turntable",
+      "Felt slipmat",
+      "Dust cover",
+      "Power adapter 12 V",
+      "RCA cable 1.2 m",
+      "Counterweight",
+      "Quick start guide"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-LX1",
+    "name": "Lumen LX-1 Reference Turntable",
+    "manufacturer": "Harmonia Labs",
+    "slogan": "The last turntable you will ever buy.",
+    "about": "Our flagship: a hand-finished plinth, an inverted ceramic bearing and a precision carbon tonearm with adjustable azimuth and VTA. The external power supply generates a clean sine wave for the motor, so speed stays rock solid. Each unit is tested and signed by the technician who built it.",
+    "categories": [
+      "Audio",
+      "Turntables"
+    ],
+    "price": {
+      "list": 1299,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.9,
+      "numberOfReviews": 41
+    },
+    "labels": [
+      "vinyl",
+      "hi-fi",
+      "audiophile",
+      "belt drive",
+      "handmade"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Brussels",
+      "quantity": 11
+    },
+    "delivery": {
+      "cost": 0,
+      "days": 7,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Walnut Veneer",
+        "hex": "#6B4A32",
+        "priceDelta": 0,
+        "stock": 4
+      },
+      {
+        "name": "Rosewood",
+        "hex": "#5A2A22",
+        "priceDelta": 90,
+        "stock": 2
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#1A1A1A",
+        "priceDelta": 0,
+        "stock": 5
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "No cartridge",
+        "price": 0,
+        "stylus": "None",
+        "stock": 11
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 6
+      },
+      {
+        "id": "gold",
+        "name": "Reference MC cartridge",
+        "price": 189,
+        "stylus": "Line contact",
+        "stock": 4
+      }
+    ],
+    "careBundle": {
+      "title": "Audiophile Care Kit",
+      "discountPercent": 10,
+      "contents": [
+        {
+          "item": "Record cleaning fluid 250 ml",
+          "retail": 19
+        },
+        {
+          "item": "Digital stylus force gauge",
+          "retail": 29
+        },
+        {
+          "item": "Bubble spirit level",
+          "retail": 9
+        },
+        {
+          "item": "Rice paper inner sleeves (50)",
+          "retail": 24
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.03 %",
+      "signalToNoise": "> 85 dB",
+      "tonearmLength": "10 inch",
+      "bluetooth": "None",
+      "outputs": "RCA phono / XLR balanced",
+      "weight": "16.8 kg"
+    },
+    "keyFeatures": [
+      "Inverted ceramic bearing",
+      "Carbon tonearm with VTA adjust",
+      "External sine wave power supply",
+      "Signed by the builder"
+    ],
+    "imageHints": [
+      "high end turntable studio shot",
+      "carbon tonearm macro",
+      "audiophile listening chair"
+    ],
+    "setup": {
+      "minutes": 45,
+      "toolsNeeded": true
+    },
+    "legal": {
+      "warrantyYears": 10,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Plinth",
+      "Platter",
+      "Tonearm",
+      "Drive belt",
+      "Power supply unit",
+      "Alignment protractor",
+      "White cotton gloves",
+      "Signed certificate"
+    ],
+    "compatibleFormats": [
+      "12\" LPs"
+    ]
+  },
+  {
+    "sku": "TT-DS45",
+    "name": "Disco DS-45 Groove Station",
+    "manufacturer": "Kosmos Sound",
+    "slogan": "Turn the living room into a dance floor.",
+    "about": "An all-in-one music centre inspired by the disco era: turntable, FM radio and two-way speakers in one cabinet. Mirror-ball chrome trim and warm amber lights on the front give it a proper party look. A line output lets you connect a bigger amplifier when the neighbours are invited too.",
+    "categories": [
+      "Audio",
+      "Vintage Turntables"
+    ],
+    "price": {
+      "list": 549,
+      "currency": "EUR",
+      "vat": 21
+    },
+    "customerRating": {
+      "stars": 4.2,
+      "numberOfReviews": 96
+    },
+    "labels": [
+      "vinyl",
+      "vintage",
+      "all-in-one",
+      "built-in speakers",
+      "radio"
+    ],
+    "stock": {
+      "inStock": true,
+      "warehouse": "Rotterdam",
+      "quantity": 20
+    },
+    "delivery": {
+      "cost": 14.9,
+      "days": 5,
+      "insured": true
+    },
+    "plinthFinishes": [
+      {
+        "name": "Chrome Silver",
+        "hex": "#BFC1C2",
+        "priceDelta": 0,
+        "stock": 7
+      },
+      {
+        "name": "Mustard Yellow",
+        "hex": "#D4A017",
+        "priceDelta": 0,
+        "stock": 5
+      },
+      {
+        "name": "Burnt Orange",
+        "hex": "#C8551B",
+        "priceDelta": 0,
+        "stock": 8
+      }
+    ],
+    "cartridgeUpgrades": [
+      {
+        "id": "stock",
+        "name": "Included MM cartridge",
+        "price": 0,
+        "stylus": "Conical",
+        "stock": 20
+      },
+      {
+        "id": "red",
+        "name": "Studio MM cartridge",
+        "price": 79,
+        "stylus": "Nude elliptical",
+        "stock": 9
+      }
+    ],
+    "careBundle": {
+      "title": "Vinyl Care Kit",
+      "discountPercent": 20,
+      "contents": [
+        {
+          "item": "Carbon fibre record brush",
+          "retail": 12
+        },
+        {
+          "item": "Stylus cleaning gel",
+          "retail": 9.5
+        },
+        {
+          "item": "Anti-static inner sleeves (25)",
+          "retail": 11
+        }
+      ]
+    },
+    "technicalData": {
+      "speeds": "33 1/3 and 45 RPM",
+      "wowAndFlutter": "< 0.2 %",
+      "signalToNoise": "> 62 dB",
+      "tonearmLength": "8.5 inch",
+      "bluetooth": "5.0 input",
+      "outputs": "RCA line / headphone jack",
+      "weight": "14.3 kg"
+    },
+    "keyFeatures": [
+      "Built-in FM radio",
+      "Two-way stereo speakers",
+      "Amber front lighting",
+      "Bluetooth input"
+    ],
+    "imageHints": [
+      "disco music centre with mirror ball",
+      "chrome record console",
+      "seventies party living room"
+    ],
+    "setup": {
+      "minutes": 5,
+      "toolsNeeded": false
+    },
+    "legal": {
+      "warrantyYears": 2,
+      "returnDays": 30
+    },
+    "inTheBox": [
+      "Music centre",
+      "Felt slipmat",
+      "Dust cover",
+      "FM antenna",
+      "Power cable",
+      "Remote control",
+      "Manual"
+    ],
+    "compatibleFormats": [
+      "7\" singles",
+      "10\" records",
+      "12\" LPs"
+    ]
+  }
+]

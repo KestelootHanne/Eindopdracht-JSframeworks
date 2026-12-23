@@ -1,0 +1,8 @@
+@use '../settings/variables' as *;
+
+body {
+  min-height: 100vh;
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: $line-height-base;
+}

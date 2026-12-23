@@ -1,0 +1,7 @@
+// Settings and Tools are loaded directly in the partials that need them.
+
+// Generic
+@use 'generic/reset';
+
+// Elements
+@use 'elements/page';

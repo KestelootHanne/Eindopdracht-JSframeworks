@@ -23,8 +23,12 @@ const router = createRouter({
       component: () => import('../views/CartView.vue'),
     },
   ],
-  // bij elke nieuwe pagina terug naar boven scrollen
-  scrollBehavior() {
+  // link met een #anker (bv. Shop in de navigatie): naar die sectie scrollen,
+  // anders bij elke nieuwe pagina terug naar boven
+  scrollBehavior(to) {
+    if (to.hash) {
+      return { el: to.hash, behavior: 'smooth' }
+    }
     return { top: 0 }
   },
 })

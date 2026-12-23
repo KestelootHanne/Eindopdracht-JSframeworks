@@ -1,0 +1,147 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+.c-site-header {
+  padding-block: $spacing-xl;
+  color: $color-header-text;
+  background-color: $color-header-background;
+}
+
+// mobiel: logo en iconen op één rij, het menu schuift eronder (flex-wrap)
+.c-site-header__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+
+  @include from-lg {
+    flex-wrap: nowrap;
+    min-height: $header-bar-height;
+  }
+}
+
+.c-site-header__nav {
+  display: none;
+  flex-basis: 100%;
+  order: 1;
+
+  @include from-lg {
+    display: block;
+    flex-basis: auto;
+    order: 0;
+  }
+}
+
+.c-site-header__nav--open {
+  display: block;
+}
+
+.c-site-header__links {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+
+  @include from-lg {
+    flex-direction: row;
+  }
+}
+
+.c-site-header__link {
+  display: block;
+  padding: $spacing-sm $spacing-lg;
+  color: $color-header-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  text-decoration: none;
+  border-radius: $border-radius-round;
+  transition: background-color $transition-base;
+}
+
+.c-site-header__link:hover {
+  background-color: $color-link-hover;
+}
+
+.c-site-header__link:focus-visible {
+  outline: $focus-outline;
+  outline-offset: $focus-offset;
+}
+
+.c-site-header__link--active,
+.c-site-header__link--active:hover {
+  color: $color-header-background;
+  background-color: $color-header-text;
+}
+
+.c-site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: $spacing-lg;
+}
+
+.c-site-header__icon-button {
+  display: block;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.c-site-header__icon-button:focus-visible,
+.c-site-header__cart:focus-visible,
+.c-site-header__toggle:focus-visible {
+  outline: $focus-outline;
+  outline-offset: $focus-offset;
+}
+
+.c-site-header__icon {
+  width: $icon-size-nav;
+  height: $icon-size-nav;
+}
+
+// winkelmandje met het bolletje rechtsboven (zoals "Cart with count" in Figma)
+.c-site-header__cart {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: $cart-width;
+  height: $cart-height;
+}
+
+.c-site-header__badge {
+  position: absolute;
+  top: 0;
+  left: $badge-offset-left;
+  padding: $spacing-2xs $badge-padding-inline;
+  color: $color-badge-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  background-color: $color-badge-background;
+  border-radius: $border-radius-round;
+}
+
+.c-site-header__toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-xs;
+  width: $toggle-size;
+  height: $toggle-size;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+
+  @include from-lg {
+    display: none;
+  }
+}
+
+.c-site-header__toggle-bar {
+  display: block;
+  width: $toggle-bar-width;
+  height: $toggle-bar-height;
+  background-color: $color-header-text;
+  border-radius: $border-radius-round;
+}

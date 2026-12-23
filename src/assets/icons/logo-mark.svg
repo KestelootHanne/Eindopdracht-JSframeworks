@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mark">
+<ellipse id="Petal" cx="24" cy="11.04" rx="7.2" ry="11.04" fill="#CE793A"/>
+<ellipse id="Petal_2" cx="33.1641" cy="14.8359" rx="7.2" ry="11.04" transform="rotate(45 33.1641 14.8359)" fill="#CE793A"/>
+<ellipse id="Petal_3" cx="36.96" cy="24" rx="11.04" ry="7.2" fill="#CE793A"/>
+<ellipse id="Petal_4" cx="33.1641" cy="33.1641" rx="7.2" ry="11.04" transform="rotate(135 33.1641 33.1641)" fill="#CE793A"/>
+<ellipse id="Petal_5" cx="24" cy="36.96" rx="7.2" ry="11.04" fill="#CE793A"/>
+<ellipse id="Petal_6" cx="14.8359" cy="33.1641" rx="7.2" ry="11.04" transform="rotate(-135 14.8359 33.1641)" fill="#CE793A"/>
+<ellipse id="Petal_7" cx="11.04" cy="24" rx="11.04" ry="7.2" fill="#CE793A"/>
+<ellipse id="Petal_8" cx="14.8359" cy="14.8359" rx="7.2" ry="11.04" transform="rotate(-45 14.8359 14.8359)" fill="#CE793A"/>
+<ellipse id="Petal_9" cx="24" cy="11.04" rx="3.12" ry="6.24" fill="#E5D1A4"/>
+<ellipse id="Petal_10" cx="33.1641" cy="14.8359" rx="3.12" ry="6.24" transform="rotate(45 33.1641 14.8359)" fill="#E5D1A4"/>
+<ellipse id="Petal_11" cx="36.96" cy="24" rx="6.24" ry="3.12" fill="#E5D1A4"/>
+<ellipse id="Petal_12" cx="33.1641" cy="33.1641" rx="3.12" ry="6.24" transform="rotate(135 33.1641 33.1641)" fill="#E5D1A4"/>
+<ellipse id="Petal_13" cx="24" cy="36.96" rx="3.12" ry="6.24" fill="#E5D1A4"/>
+<ellipse id="Petal_14" cx="14.8359" cy="33.1641" rx="3.12" ry="6.24" transform="rotate(-135 14.8359 33.1641)" fill="#E5D1A4"/>
+<ellipse id="Petal_15" cx="11.04" cy="24" rx="6.24" ry="3.12" fill="#E5D1A4"/>
+<ellipse id="Petal_16" cx="14.8359" cy="14.8359" rx="3.12" ry="6.24" transform="rotate(-45 14.8359 14.8359)" fill="#E5D1A4"/>
+<circle id="Record" cx="24" cy="24" r="8.85" fill="#480902" stroke-width="1.5" stroke="#E5D1A4"/>
+<circle id="Label" cx="24" cy="24" r="3.6" fill="#B64B12"/>
+</g>
+</svg>

@@ -35,9 +35,6 @@ const isCartPage = computed(() => route.name === 'cart')
 
 const cartLabel = computed(() => `Cart, ${props.cartCount} items`)
 
-// hartje wordt gevuld bij een klik, zoals in het Figma-prototype
-const isFavorite = ref(false)
-
 // mobiel menu open of dicht
 const isMenuOpen = ref(false)
 
@@ -76,21 +73,16 @@ watch(
       </nav>
 
       <div class="c-site-header__actions">
-        <button
-          type="button"
-          class="c-site-header__icon-button"
-          aria-label="Favorites"
-          :aria-pressed="isFavorite"
-          @click="isFavorite = !isFavorite"
-        >
+        <!-- hartje gaat ook naar het winkelmandje -->
+        <RouterLink :to="{ name: 'cart' }" class="c-site-header__icon-link" aria-label="Favorites">
           <img
-            :src="isFavorite ? heartActiveIcon : heartIcon"
+            :src="isCartPage ? heartActiveIcon : heartIcon"
             alt=""
             class="c-site-header__icon"
             width="28"
             height="28"
           />
-        </button>
+        </RouterLink>
 
         <RouterLink :to="{ name: 'cart' }" class="c-site-header__cart" :aria-label="cartLabel">
           <img

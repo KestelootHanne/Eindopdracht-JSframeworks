@@ -79,15 +79,11 @@
   gap: $spacing-lg;
 }
 
-.c-site-header__icon-button {
+.c-site-header__icon-link {
   display: block;
-  padding: 0;
-  cursor: pointer;
-  background: none;
-  border: 0;
 }
 
-.c-site-header__icon-button:focus-visible,
+.c-site-header__icon-link:focus-visible,
 .c-site-header__cart:focus-visible,
 .c-site-header__toggle:focus-visible {
   outline: $focus-outline;

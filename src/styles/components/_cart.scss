@@ -1,0 +1,13 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// winkelmandje/betaalpagina: banner bovenaan, daaronder de items en het formulier
+.c-cart {
+  flex-grow: 1;
+  padding-block: $cart-padding-block-mobile;
+  color: $color-text;
+
+  @include from-lg {
+    padding-block: $cart-padding-top $cart-padding-bottom;
+  }
+}

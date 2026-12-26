@@ -1,0 +1,89 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// Figma "Banner": groene kaart met afgeronde hoeken, patronen worden afgeknipt
+// mobiel: tekst bovenaan, onderaan ruimte vrij voor de patronen
+.c-page-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: $page-banner-padding-block-mobile $page-banner-padding-inline-mobile
+    $page-banner-art-space-mobile;
+  color: $color-banner-text;
+  background-color: $color-banner-background;
+  border-radius: $page-banner-radius-mobile;
+
+  @include from-lg {
+    min-height: $page-banner-min-height;
+    padding: $page-banner-padding-block $page-banner-padding-inline;
+    border-radius: $page-banner-radius;
+  }
+}
+
+// alle patronen samen in één groep (Figma: x 610 tot 1270, y 16 tot 430 binnen de banner)
+// de kinderen staan in % van die groep, zo schalen ze samen mee
+.c-page-banner__art {
+  position: absolute;
+  right: $page-banner-art-right-mobile;
+  bottom: $page-banner-art-bottom-mobile;
+  width: $page-banner-art-width-mobile;
+  aspect-ratio: $page-banner-art-ratio;
+
+  @include from-lg {
+    top: $page-banner-art-top;
+    right: $page-banner-art-right;
+    bottom: auto;
+    width: $page-banner-art-width;
+  }
+}
+
+.c-page-banner__rings,
+.c-page-banner__arches,
+.c-page-banner__flower {
+  position: absolute;
+  height: auto;
+}
+
+.c-page-banner__rings {
+  top: $page-banner-rings-top;
+  left: $page-banner-rings-left;
+  width: $page-banner-rings-width;
+}
+
+.c-page-banner__arches {
+  top: $page-banner-arches-top;
+  left: 0;
+  width: $page-banner-arches-width;
+}
+
+.c-page-banner__flower {
+  top: 0;
+  left: $page-banner-flower-left;
+  width: $page-banner-flower-width;
+}
+
+// tekst boven de patronen
+.c-page-banner__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.c-page-banner__title {
+  font-family: $font-family-heading;
+  font-size: $font-size-h1-mobile;
+  font-weight: $font-weight-bold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h1;
+
+  @include from-lg {
+    font-size: $font-size-h1;
+  }
+}
+
+.c-page-banner__subtitle {
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}

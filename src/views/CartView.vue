@@ -1,8 +1,20 @@
-<script setup></script>
+<script setup>
+import { computed } from 'vue'
+import PageBanner from '../components/PageBanner.vue'
+
+// tijdelijk vast aantal: komt later uit de useCart composable
+const itemCount = 2
+
+const bannerSubtitle = computed(() => {
+  const items = itemCount === 1 ? '1 item' : `${itemCount} items`
+  return `${items} · review your order, then fill in your details.`
+})
+</script>
 
 <template>
-  <main>
-    <h1>Winkelmandje</h1>
-    <p>Hier komen de items uit useCart en het checkout-formulier.</p>
+  <main class="c-cart">
+    <div class="o-container">
+      <PageBanner title="Cart & checkout" :subtitle="bannerSubtitle" />
+    </div>
   </main>
 </template>

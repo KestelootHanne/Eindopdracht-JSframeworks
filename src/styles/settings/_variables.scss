@@ -31,6 +31,8 @@ $color-badge-soft: $color-beige;
 $color-badge-warning: $color-orange-dark;
 $color-option-selected: $color-beige;
 $color-bundle-background: $color-white;
+$color-banner-background: $color-accent;
+$color-banner-text: $color-white;
 
 // Typography
 $font-family-base: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -251,6 +253,39 @@ $hero-turntable-right-mobile: -22vw;
 $hero-turntable-bottom-mobile: -18vw;
 // naald draait naar boven over de plaat zodat hij altijd in beeld blijft
 $hero-needle-rotate-mobile: -28deg;
+
+// Banner winkelmandje (Figma "Banner": 1236 x 200px, padding 40 x 56px, hoeken 32px)
+$page-banner-min-height: 12.5rem;
+$page-banner-padding-block: 2.5rem;
+$page-banner-padding-inline: 3.5rem;
+$page-banner-radius: 2rem;
+// patronengroep: 660 x 414px, 16px van boven, 34px rechts buiten de banner
+// desktop: vw-waarde = Figma-px / 1440, gemaximeerd op de Figma-px
+$page-banner-art-ratio: 1.5942; // 660 / 414
+$page-banner-art-width: min(45.83vw, 41.25rem);
+$page-banner-art-right: max(-2.36vw, -2.125rem);
+$page-banner-art-top: 1rem;
+// patronen binnen de groep (in %): left / top / width
+$page-banner-rings-left: 39.39%;
+$page-banner-rings-top: 3.38%;
+$page-banner-rings-width: 60.61%;
+$page-banner-arches-top: 22.71%;
+$page-banner-arches-width: 27.27%;
+$page-banner-flower-left: 23.48%;
+$page-banner-flower-width: 19.64%;
+// mobiel: kleinere groep rechtsonder, ongeveer de bovenste helft zichtbaar
+$page-banner-padding-block-mobile: 1.75rem;
+$page-banner-padding-inline-mobile: 1.5rem;
+$page-banner-radius-mobile: 1.5rem;
+$page-banner-art-space-mobile: 6.5rem;
+$page-banner-art-width-mobile: 16rem;
+$page-banner-art-right-mobile: -0.75rem;
+$page-banner-art-bottom-mobile: -4.5rem;
+
+// Winkelmandje-pagina
+$cart-padding-top: 2.5rem;
+$cart-padding-bottom: 6rem;
+$cart-padding-block-mobile: 2rem;
 
 // Motion
 $transition-base: 0.2s ease;

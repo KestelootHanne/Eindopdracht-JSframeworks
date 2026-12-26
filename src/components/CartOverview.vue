@@ -10,6 +10,9 @@ defineProps({
     required: true,
   },
 })
+
+// geeft de id van het item door aan de pagina, die haalt het uit het winkelmandje
+defineEmits(['remove'])
 </script>
 
 <template>
@@ -22,7 +25,7 @@ defineProps({
       </RouterLink>
     </div>
 
-    <ul class="c-cart-overview__items">
+    <ul v-if="items.length > 0" class="c-cart-overview__items">
       <CartItem
         v-for="item in items"
         :key="item.id"
@@ -31,7 +34,11 @@ defineProps({
         :price="item.price"
         :photo="item.photo"
         :quantity="item.quantity"
+        @remove="$emit('remove', item.id)"
       />
     </ul>
+
+    <!-- alles verwijderd: melding in plaats van een lege lijst -->
+    <p v-else class="c-cart-overview__empty">Your cart is empty.</p>
   </section>
 </template>

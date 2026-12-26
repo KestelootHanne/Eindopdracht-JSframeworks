@@ -29,6 +29,9 @@ defineProps({
     required: true,
   },
 })
+
+// de ouder beslist wat er gebeurt als je op "Remove" klikt
+defineEmits(['remove'])
 </script>
 
 <template>
@@ -54,8 +57,8 @@ defineProps({
     <div class="c-cart-item__info">
       <h3 class="c-cart-item__name">{{ name }}</h3>
       <p v-for="detail in details" :key="detail" class="c-cart-item__detail">{{ detail }}</p>
-      <!-- verwijderen en aantal aanpassen werken pas met de useCart composable -->
-      <button type="button" class="c-cart-item__remove">
+      <!-- aantal aanpassen werkt pas met de useCart composable -->
+      <button type="button" class="c-cart-item__remove" @click="$emit('remove')">
         Remove<span class="u-visually-hidden"> {{ name }}</span>
       </button>
     </div>

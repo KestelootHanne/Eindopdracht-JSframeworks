@@ -1,5 +1,6 @@
 <script setup>
-import { computed, reactive } from 'vue'
+import { ref, computed, reactive } from 'vue'
+import BreadcrumbNav from '../components/BreadcrumbNav.vue'
 import PageBanner from '../components/PageBanner.vue'
 import CartOverview from '../components/CartOverview.vue'
 import CheckoutStep from '../components/CheckoutStep.vue'
@@ -8,8 +9,12 @@ import ChoiceCards from '../components/ChoiceCards.vue'
 import OrderSummary from '../components/OrderSummary.vue'
 import placeholderPhoto from '../assets/images/turntable-placeholder.png'
 
+// broodkruimels: Shop / Cart, zoals op de detailpagina
+const breadcrumbs = [{ label: 'Shop', to: { name: 'home', hash: '#shop' } }, { label: 'Cart' }]
+
 // tijdelijke voorbeelddata uit het Figma-design: komt later uit de useCart composable
-const cartItems = [
+// ref: zo past de pagina zich aan als er een item verwijderd wordt
+const cartItems = ref([
   {
     id: 'TT-VX30-walnut-red',
     name: 'Groove VX-30 Belt Drive Turntable',
@@ -31,10 +36,16 @@ const cartItems = [
     photo: '',
     quantity: 1,
   },
-]
+])
+
+// filter maakt een nieuwe lijst zonder het item met deze id
+function removeItem(id) {
+  cartItems.value = cartItems.value.filter((item) => item.id !== id)
+}
 
 const bannerSubtitle = computed(() => {
-  const count = cartItems.length
+  const count = cartItems.value.length
+  if (count === 0) return 'Your cart is empty · find something you like in the shop.'
   const items = count === 1 ? '1 item' : `${count} items`
   return `${items} · review your order, then fill in your details.`
 })
@@ -81,13 +92,15 @@ function placeOrder() {
 <template>
   <main class="c-cart-page">
     <div class="o-container">
+      <BreadcrumbNav class="c-cart-page__breadcrumb" :items="breadcrumbs" />
+
       <PageBanner title="Cart & checkout" :subtitle="bannerSubtitle" />
 
       <!-- Figma "Columns": links de stappen, rechts het overzicht van de bestelling -->
       <!-- novalidate: geen standaardmeldingen van de browser, we tonen later eigen foutmeldingen -->
       <form class="c-cart-page__columns" novalidate @submit.prevent="placeOrder">
         <div class="c-cart-page__main">
-          <CartOverview :items="cartItems" />
+          <CartOverview :items="cartItems" @remove="removeItem" />
 
           <CheckoutStep :step="2" title="Contact details">
             <div class="c-checkout-form__row c-checkout-form__row--half">

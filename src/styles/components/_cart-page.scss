@@ -12,6 +12,15 @@
   }
 }
 
+// broodkruimels boven de banner, zelfde ruimte als op de detailpagina
+.c-cart-page__breadcrumb {
+  margin-bottom: $detail-breadcrumb-gap-mobile;
+
+  @include from-lg {
+    margin-bottom: $detail-breadcrumb-gap;
+  }
+}
+
 // mobiel: alles onder elkaar
 // desktop: stappen links (748px), overzicht rechts (440px), zoals Figma "Columns"
 .c-cart-page__columns {

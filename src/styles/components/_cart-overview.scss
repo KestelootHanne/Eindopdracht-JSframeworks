@@ -35,3 +35,11 @@
   padding-top: $spacing-lg;
   border-top: 1px solid $color-divider;
 }
+
+// zelfde lijn en ruimte als een item, zodat de kaart niet verspringt
+.c-cart-overview__empty {
+  padding-top: $spacing-lg;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  border-top: 1px solid $color-divider;
+}

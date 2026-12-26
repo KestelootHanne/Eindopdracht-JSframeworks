@@ -2,7 +2,7 @@
 @use '../tools/mixins' as *;
 
 // winkelmandje/betaalpagina: banner bovenaan, daaronder de items en het formulier
-.c-cart {
+.c-cart-page {
   flex-grow: 1;
   padding-block: $cart-padding-block-mobile;
   color: $color-text;

@@ -12,7 +12,7 @@ const bannerSubtitle = computed(() => {
 </script>
 
 <template>
-  <main class="c-cart">
+  <main class="c-cart-page">
     <div class="o-container">
       <PageBanner title="Cart & checkout" :subtitle="bannerSubtitle" />
     </div>

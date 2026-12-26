@@ -1,0 +1,21 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// witte kaart met beige rand, voor elke stap van de checkout
+// container: de inhoud (items, velden) kijkt naar de breedte van de kaart, niet van het scherm
+// (op desktop staat de kaart in een smallere kolom naast het overzicht)
+.c-checkout-card {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  padding: $checkout-card-padding-mobile;
+  background-color: $color-checkout-card-background;
+  border: 1px solid $color-checkout-card-border;
+  border-radius: $checkout-card-radius-mobile;
+
+  @include from-lg {
+    padding: $checkout-card-padding;
+    border-radius: $checkout-card-radius;
+  }
+}

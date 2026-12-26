@@ -27,7 +27,7 @@ const retailTotal = computed(() =>
 <template>
   <div class="c-care-bundle">
     <label class="c-care-bundle__header">
-      <input v-model="model" type="checkbox" class="c-care-bundle__checkbox" />
+      <input v-model="model" type="checkbox" class="c-checkbox" />
       <span>Add the {{ bundle.title }}</span>
       <span class="c-care-bundle__badge">Save {{ bundle.discountPercent }}%</span>
     </label>

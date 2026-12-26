@@ -15,6 +15,11 @@ defineProps({
     type: String,
     default: 'item',
   },
+  // kleinere versie voor in het winkelmandje (Figma: 88 x 40px)
+  compact: {
+    type: Boolean,
+    default: false,
+  },
 })
 
 // v-model: het gekozen aantal
@@ -22,7 +27,7 @@ const model = defineModel({ type: Number, required: true })
 </script>
 
 <template>
-  <div class="c-quantity-stepper">
+  <div class="c-quantity-stepper" :class="{ 'c-quantity-stepper--compact': compact }">
     <button
       type="button"
       class="c-quantity-stepper__button"

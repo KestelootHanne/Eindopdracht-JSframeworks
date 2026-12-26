@@ -1,0 +1,68 @@
+@use '../settings/variables' as *;
+
+// rijen met velden in de checkout-kaarten
+// de breedte van de kaart (container) bepaalt hoeveel velden er naast elkaar passen
+.c-checkout-form__row {
+  display: grid;
+  align-items: start;
+  gap: $spacing-lg $spacing-md;
+}
+
+// e-mail + telefoon, voornaam + achternaam: smal onder elkaar, anders naast elkaar
+.c-checkout-form__row--half {
+  @container (min-width: #{$checkout-half-from}) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+// straat over de volle breedte, nummer en bus eronder
+// breed (Figma): straat | nummer 120px | bus 120px
+.c-checkout-form__row--street {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    'street street'
+    'number box';
+
+  @container (min-width: #{$checkout-row-from}) {
+    grid-template-columns: minmax(0, 1fr) $checkout-number-width $checkout-number-width;
+    grid-template-areas: 'street number box';
+  }
+}
+
+// postcode + gemeente, land eronder
+// breed (Figma): postcode 160px | gemeente | land 200px
+.c-checkout-form__row--city {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-areas:
+    'postcode city'
+    'country country';
+
+  @container (min-width: #{$checkout-row-from}) {
+    grid-template-columns: $checkout-postcode-width minmax(0, 1fr) $checkout-country-width;
+    grid-template-areas: 'postcode city country';
+  }
+}
+
+.c-checkout-form__street {
+  grid-area: street;
+}
+
+.c-checkout-form__number {
+  grid-area: number;
+}
+
+.c-checkout-form__box {
+  grid-area: box;
+}
+
+.c-checkout-form__postcode {
+  grid-area: postcode;
+}
+
+.c-checkout-form__city {
+  grid-area: city;
+}
+
+.c-checkout-form__country {
+  grid-area: country;
+}

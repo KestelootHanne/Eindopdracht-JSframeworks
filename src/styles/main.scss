@@ -35,6 +35,15 @@
 @use 'components/breadcrumb';
 @use 'components/page-banner';
 @use 'components/cart-page';
+@use 'components/checkout-card';
+@use 'components/step-title';
+@use 'components/cart-overview';
+@use 'components/cart-item';
+@use 'components/order-summary';
+@use 'components/checkbox';
+@use 'components/form-field';
+@use 'components/checkout-form';
+@use 'components/choice-cards';
 
 // Utilities
 @use 'utilities/visually-hidden';

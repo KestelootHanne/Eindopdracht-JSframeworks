@@ -1,0 +1,90 @@
+@use '../settings/variables' as *;
+
+// smalle kaart: foto links, info rechts, aantal en prijs op een rij eronder
+// brede kaart (Figma): foto, info, aantal en prijs naast elkaar
+.c-cart-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    'thumbnail info info'
+    'thumbnail quantity price';
+  align-items: center;
+  gap: $spacing-sm-plus $spacing-md;
+
+  @container (min-width: #{$cart-item-row-from}) {
+    grid-template-columns: auto 1fr auto $cart-price-width;
+    grid-template-areas: 'thumbnail info quantity price';
+    gap: $spacing-lg;
+  }
+}
+
+.c-cart-item__thumbnail {
+  grid-area: thumbnail;
+  width: $cart-thumbnail-size-mobile;
+  height: auto;
+
+  @container (min-width: #{$cart-item-row-from}) {
+    width: $cart-thumbnail-size;
+  }
+}
+
+// echte foto: rond bijgesneden met een olijfgroene ring, zoals het lege bolletje
+.c-cart-item__thumbnail--photo {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: $cart-thumbnail-ring solid $color-thumbnail-ring;
+  border-radius: $border-radius-round;
+}
+
+.c-cart-item__info {
+  display: flex;
+  flex-direction: column;
+  grid-area: info;
+  align-items: flex-start;
+  gap: $spacing-xs;
+  min-width: 0;
+}
+
+.c-cart-item__name {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-regular;
+  line-height: $line-height-body;
+}
+
+.c-cart-item__detail {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-cart-item__remove {
+  padding: 0;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  color: $color-remove;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.c-cart-item__remove:hover {
+  text-decoration: underline;
+}
+
+.c-cart-item__remove:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+.c-cart-item__quantity {
+  grid-area: quantity;
+  justify-self: start;
+}
+
+.c-cart-item__price {
+  grid-area: price;
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+  text-align: right;
+}

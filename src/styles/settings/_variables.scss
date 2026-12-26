@@ -286,6 +286,64 @@ $page-banner-art-bottom-mobile: -4.5rem;
 $cart-padding-top: 2.5rem;
 $cart-padding-bottom: 6rem;
 $cart-padding-block-mobile: 2rem;
+// Figma "Columns": 32px onder de banner, links 748px, rechts 440px, 48px ertussen
+$cart-banner-gap: 2rem;
+$cart-main-width: 46.75rem;
+$cart-summary-width: 27.5rem;
+$cart-column-gap: 3rem;
+$cart-section-gap: 2rem;
+
+// Witte kaarten van de checkout (Figma "Cart", "Contact", ...): padding 28 / 32 / 32px, hoeken 24px
+$color-checkout-card-background: $color-white;
+$color-checkout-card-border: $color-beige;
+$color-divider: $color-beige;
+$checkout-card-padding: 1.75rem 2rem 2rem;
+$checkout-card-padding-mobile: 1.25rem 1rem 1.5rem;
+$checkout-card-radius: 1.5rem;
+$checkout-card-radius-mobile: 1rem;
+
+// Stapnummer (Figma "Step number": bruin bolletje van 32px)
+$color-step-background: $color-brown;
+$color-step-text: $color-beige;
+$step-number-size: 2rem;
+
+// Item in het winkelmandje (Figma "Cart item": foto 96px, prijs 110px breed)
+$color-remove: $color-orange-dark;
+$color-thumbnail-ring: $color-olive;
+$cart-thumbnail-size: 6rem;
+$cart-thumbnail-size-mobile: 4.5rem;
+$cart-thumbnail-ring: 2px;
+$cart-price-width: 6.875rem;
+// vanaf deze breedte van de kaart staat alles naast elkaar op één rij
+$cart-item-row-from: 36rem;
+
+// Besteloverzicht (Figma "Order summary": foto's van 48px)
+$summary-thumbnail-size: 3rem;
+$color-checkbox-background: $color-white;
+
+// Invoervelden (Figma "Field": label, 6px, veld van 50px hoog met hoeken van 12px)
+$color-input-background: $color-white;
+$color-input-border: $color-olive;
+$color-error: $color-orange-dark;
+$input-radius: 0.75rem;
+$input-padding: 0.8125rem 1rem;
+$border-width-error: 2px;
+$field-gap: 0.375rem;
+$error-dot-size: 0.75rem;
+$opacity-placeholder: 0.45;
+
+// Rijen van het formulier (Figma: nummer en bus 120px, postcode 160px, land 200px)
+$checkout-number-width: 7.5rem;
+$checkout-postcode-width: 10rem;
+$checkout-country-width: 12.5rem;
+// vanaf deze breedte van de kaart: twee velden naast elkaar / alles zoals in Figma
+$checkout-half-from: 26rem;
+$checkout-row-from: 36rem;
+
+// Keuzekaarten voor levering en betaling (Figma "Option")
+$color-choice-selected: $color-beige-light;
+$choice-legend-gap: 0.625rem;
+$choice-text-gap: 0.125rem;
 
 // Motion
 $transition-base: 0.2s ease;

@@ -12,6 +12,11 @@
   border-radius: $border-radius-round;
 }
 
+.c-quantity-stepper--compact {
+  gap: $spacing-xs;
+  padding: $spacing-sm;
+}
+
 .c-quantity-stepper__button {
   padding: 0 $spacing-sm;
   color: inherit;

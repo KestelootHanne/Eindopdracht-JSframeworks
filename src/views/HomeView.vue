@@ -1,8 +1,15 @@
-<script setup></script>
+<script setup>
+import HeroBanner from '../components/HeroBanner.vue'
+</script>
 
 <template>
   <main>
-    <h1>Overzicht</h1>
+    <HeroBanner
+      title="Drop the needle"
+      subtitle="Turntables, vinyl and everything 70s, picked for a warm sound."
+    />
+
+    <h2>Overzicht</h2>
     <p>Hier komen alle producten met de filters.</p>
 
     <!-- tijdelijke testlink naar een detailpagina -->

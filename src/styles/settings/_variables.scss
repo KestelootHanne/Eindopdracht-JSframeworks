@@ -10,11 +10,18 @@ $color-header-text: $color-beige;
 $color-link-hover: rgba(229, 209, 164, 0.15);
 $color-badge-background: $color-orange-dark;
 $color-badge-text: $color-white;
+$color-hero-background: $color-brown;
+$color-hero-title: $color-white;
+$color-hero-text: $color-beige;
 
 // Typography
 $font-family-base: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 $font-family-heading: 'Fraunces', Georgia, serif;
 $font-variation-heading: 'SOFT' 0, 'WONK' 1;
+$font-family-display: 'Pacifico', cursive;
+// 96px op 1440px breed (6.67vw), minstens 48px op mobiel
+$font-size-hero: clamp(3rem, 6.67vw, 6rem);
+$font-weight-regular: 400;
 $font-size-sm: 0.8125rem;
 $font-size-base: 1rem;
 $font-size-logo: 2.25rem;
@@ -51,6 +58,26 @@ $badge-padding-inline: 0.375rem;
 $toggle-size: 2.75rem;
 $toggle-bar-width: 1.5rem;
 $toggle-bar-height: 2px;
+
+// Hero (Figma "header", 1440 x 775 min de 120px navigatie = 655px hoog)
+// desktop: vw-waarde = Figma-px / 1440, gemaximeerd op de Figma-px
+$hero-content-width: 39.375rem;
+$hero-padding-top: 0.5625rem;
+$hero-min-height: min(45.5vw, 40.9375rem);
+$hero-waves-width: min(68vw, 61.1875rem);
+$hero-waves-left: max(-4.72vw, -4.25rem);
+$hero-waves-bottom: min(1.32vw, 1.1875rem);
+$hero-record-width: min(55.63vw, 50.0625rem);
+$hero-record-right: max(-11.32vw, -10.1875rem);
+$hero-record-bottom: max(-16.53vw, -14.875rem);
+// mobiel: tekst boven, patroon eronder
+$hero-art-space-mobile: 52vw;
+$hero-waves-width-mobile: 110vw;
+$hero-waves-left-mobile: -10vw;
+$hero-waves-bottom-mobile: 2vw;
+$hero-record-width-mobile: 75vw;
+$hero-record-right-mobile: -30vw;
+$hero-record-bottom-mobile: -25vw;
 
 // Motion
 $transition-base: 0.2s ease;

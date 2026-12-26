@@ -1,0 +1,69 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// hero sluit naadloos aan op de navigatie (zelfde bruine achtergrond)
+// mobiel: tekst bovenaan, onderaan ruimte vrij voor het patroon
+.c-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: $spacing-md $hero-art-space-mobile;
+  background-color: $color-hero-background;
+
+  @include from-lg {
+    min-height: $hero-min-height;
+    padding-block: $hero-padding-top 0;
+  }
+}
+
+.c-hero__waves,
+.c-hero__record {
+  position: absolute;
+  max-width: none; // reset zet max-width: 100%, de patronen moeten buiten de hero kunnen
+  height: auto;
+}
+
+// golven: links uitlopend, net boven de onderkant
+.c-hero__waves {
+  bottom: $hero-waves-bottom-mobile;
+  left: $hero-waves-left-mobile;
+  width: $hero-waves-width-mobile;
+
+  @include from-lg {
+    bottom: $hero-waves-bottom;
+    left: $hero-waves-left;
+    width: $hero-waves-width;
+  }
+}
+
+// plaat: valt rechts en onderaan buiten de hero (overflow: hidden)
+.c-hero__record {
+  right: $hero-record-right-mobile;
+  bottom: $hero-record-bottom-mobile;
+  width: $hero-record-width-mobile;
+
+  @include from-lg {
+    right: $hero-record-right;
+    bottom: $hero-record-bottom;
+    width: $hero-record-width;
+  }
+}
+
+// tekst boven de patronen
+.c-hero__content {
+  position: relative;
+  max-width: $hero-content-width;
+}
+
+.c-hero__title {
+  color: $color-hero-title;
+  font-family: $font-family-display;
+  font-size: $font-size-hero;
+  font-weight: $font-weight-regular;
+  line-height: normal;
+}
+
+.c-hero__subtitle {
+  color: $color-hero-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}

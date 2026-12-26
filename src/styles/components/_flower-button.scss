@@ -35,10 +35,10 @@
   white-space: nowrap;
   background-color: $color-accent;
   border-radius: $border-radius-round;
-  transition: background-color $transition-base;
 }
 
-// bloem: in rust klein achter de knop, bij hover draait ze linksboven tevoorschijn
+// bloem (groen met beige hart, Figma "2 active"): in rust klein achter de knop,
+// bij hover draait ze linksboven tevoorschijn, de knop zelf blijft groen
 .c-flower-button__flower {
   position: absolute;
   top: $flower-button-flower-top;
@@ -60,11 +60,6 @@
   left: $flower-button-center-left;
   width: $flower-button-center-width;
   height: auto;
-}
-
-.c-flower-button:hover:not(:disabled) .c-flower-button__label,
-.c-flower-button:focus-visible .c-flower-button__label {
-  background-color: $color-text;
 }
 
 .c-flower-button:hover:not(:disabled) .c-flower-button__flower,

@@ -244,7 +244,8 @@ $hero-needle-rotate-mobile: -28deg;
 
 // Motion
 $transition-base: 0.2s ease;
-$transition-flower: 0.35s ease;
+// Figma: smart animate, ease-out, 400ms
+$transition-flower: 0.4s ease-out;
 $opacity-disabled: 0.45;
 
 // Breakpoints

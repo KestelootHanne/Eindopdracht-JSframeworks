@@ -13,7 +13,7 @@ import turntables from '../assets/turntables.json'
 import placeholderPhoto from '../assets/images/turntable-placeholder.png'
 import flowerBig from '../assets/patterns/detail-flower.svg'
 import flowerSmall from '../assets/patterns/detail-flower-small.svg'
-import heartIcon from '../assets/icons/heart-brown.svg'
+import heartIcon from '../assets/icons/heart-orange-large.svg'
 import heartActiveIcon from '../assets/icons/heart-active.svg'
 import { getShortName, getProductType, formatPrice } from '../utils/product.js'
 

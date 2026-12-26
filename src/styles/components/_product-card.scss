@@ -1,0 +1,115 @@
+@use '../settings/variables' as *;
+
+// foto, groene vorm en tekst liggen op elkaar (posities uit Figma)
+.c-product-card {
+  position: relative;
+  width: $card-width;
+  height: $card-height;
+  color: $color-card-text;
+}
+
+// border-radius + object-fit: ook rechthoekige foto's worden later een cirkel
+.c-product-card__photo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: $card-photo-height;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.c-product-card__shape {
+  position: absolute;
+  top: $card-shape-top;
+  left: 0;
+  width: 100%;
+  height: $card-shape-height;
+}
+
+.c-product-card__content {
+  position: absolute;
+  top: $card-content-top;
+  right: $card-content-right;
+  left: $card-content-left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: $card-content-gap;
+}
+
+.c-product-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: $card-info-gap;
+  width: 100%;
+}
+
+.c-product-card__name {
+  height: $card-name-height;
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-weight: $font-weight-regular;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+  // lange namen worden afgekapt met "…" zodat ze niet buiten de groene vorm vallen
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.c-product-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.c-product-card__link:hover {
+  text-decoration: underline;
+}
+
+.c-product-card__link:focus-visible,
+.c-product-card__action:focus-visible {
+  outline: $focus-outline;
+  outline-offset: $focus-offset;
+}
+
+// vaste hoogte voor 2 regels, zodat elke kaart dezelfde opbouw heeft
+.c-product-card__slogan {
+  height: $card-slogan-height;
+  overflow: hidden;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-product-card__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.c-product-card__price {
+  width: $card-price-width;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-product-card__swatches {
+  display: flex;
+  align-items: center;
+}
+
+.c-product-card__actions {
+  display: flex;
+  align-items: center;
+  gap: $card-actions-gap;
+}
+
+.c-product-card__action {
+  display: block;
+  width: $icon-size-card;
+  height: $icon-size-card;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}

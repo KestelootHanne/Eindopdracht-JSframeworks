@@ -1,0 +1,7 @@
+@use '../settings/variables' as *;
+
+// inhoud gecentreerd met max. breedte uit Figma (1440 - 2 x 102 = 1236px)
+.o-container {
+  width: min(100% - #{$container-gutter * 2}, $container-max-width);
+  margin-inline: auto;
+}

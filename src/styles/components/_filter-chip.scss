@@ -1,0 +1,29 @@
+@use '../settings/variables' as *;
+
+.c-filter-chip {
+  padding: $spacing-sm $spacing-lg;
+  color: $color-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  white-space: nowrap;
+  cursor: pointer;
+  background-color: transparent;
+  border: $border-width-outline solid $color-text;
+  border-radius: $border-radius-round;
+  transition: background-color $transition-base;
+}
+
+.c-filter-chip:hover {
+  background-color: $color-range-track;
+}
+
+.c-filter-chip:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+.c-filter-chip--active,
+.c-filter-chip--active:hover {
+  color: $color-chip-active-text;
+  background-color: $color-text;
+}

@@ -1,0 +1,87 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// hero sluit naadloos aan op de navigatie (zelfde bruine achtergrond)
+// mobiel: tekst bovenaan, onderaan ruimte vrij voor het patroon
+.c-hero {
+  position: relative;
+  overflow: hidden;
+  padding-block: $spacing-md $hero-art-space-mobile;
+  background-color: $color-hero-background;
+
+  @include from-lg {
+    min-height: $hero-min-height;
+    padding-block: $hero-padding-top 0;
+  }
+}
+
+// golven: lange strook over de hele breedte, loopt door tot onder de plaat
+.c-hero__waves {
+  position: absolute;
+  bottom: $hero-waves-bottom-mobile;
+  left: $hero-waves-left-mobile;
+  width: auto;
+  max-width: none; // reset zet max-width: 100%, de golven zijn breder dan het scherm
+  height: $hero-waves-height-mobile;
+
+  @include from-lg {
+    bottom: $hero-waves-bottom;
+    left: $hero-waves-left;
+    height: $hero-waves-height;
+  }
+}
+
+// plaat + naald: valt rechts en onderaan buiten de hero (overflow: hidden)
+.c-hero__turntable {
+  position: absolute;
+  right: $hero-turntable-right-mobile;
+  bottom: $hero-turntable-bottom-mobile;
+  width: $hero-turntable-width-mobile;
+
+  @include from-lg {
+    right: $hero-turntable-right;
+    bottom: $hero-turntable-bottom;
+    width: $hero-turntable-width;
+  }
+}
+
+.c-hero__record {
+  width: 100%;
+  height: auto;
+}
+
+// naald: op mobiel rond het midden van de plaat naar boven gedraaid,
+// op desktop exact op de Figma-positie
+.c-hero__needle {
+  position: absolute;
+  top: $hero-needle-top;
+  left: $hero-needle-left;
+  width: $hero-needle-width;
+  height: auto;
+  transform: rotate($hero-needle-rotate-mobile);
+  transform-origin: $hero-needle-origin;
+
+  @include from-lg {
+    transform: none;
+  }
+}
+
+// tekst boven de patronen
+.c-hero__content {
+  position: relative;
+  max-width: $hero-content-width;
+}
+
+.c-hero__title {
+  color: $color-hero-title;
+  font-family: $font-family-display;
+  font-size: $font-size-hero;
+  font-weight: $font-weight-regular;
+  line-height: normal;
+}
+
+.c-hero__subtitle {
+  color: $color-hero-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}

@@ -1,0 +1,85 @@
+@use '../settings/variables' as *;
+
+.c-choice-cards {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.c-choice-cards__legend {
+  padding: 0 0 $choice-legend-gap;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-choice-cards__options {
+  display: flex;
+  flex-direction: column;
+  gap: $choice-legend-gap;
+}
+
+// betaalmethodes staan in Figma verder uit elkaar (20px)
+.c-choice-cards--spacious .c-choice-cards__options {
+  gap: $spacing-lg;
+}
+
+// het label is de klikbare kaart rond de verborgen radioknop
+.c-choice-cards__option {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-option-block $spacing-lg;
+  cursor: pointer;
+  border: $border-width-outline solid $color-text;
+  border-radius: $radius-option;
+  transition: background-color $transition-base;
+}
+
+.c-choice-cards__option:hover {
+  background-color: $color-link-hover;
+}
+
+// focus via het toetsenbord zit op de verborgen input, dus tonen we die op de kaart
+.c-choice-cards__option:has(:focus-visible) {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// dikkere groene rand: padding 1px kleiner zodat de kaart niet verspringt bij het kiezen
+.c-choice-cards__option--selected,
+.c-choice-cards__option--selected:hover {
+  padding: calc(#{$spacing-option-block} - 1px) calc(#{$spacing-lg} - 1px);
+  background-color: $color-choice-selected;
+  border: $border-width-option-selected solid $color-accent;
+}
+
+.c-choice-cards__radio {
+  flex-shrink: 0;
+  width: $radio-size;
+  height: $radio-size;
+}
+
+.c-choice-cards__radio--empty {
+  border: $border-width-checkbox solid $color-text;
+  border-radius: 50%;
+}
+
+.c-choice-cards__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: $choice-text-gap;
+  min-width: 0;
+}
+
+.c-choice-cards__title,
+.c-choice-cards__price {
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-choice-cards__description {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}

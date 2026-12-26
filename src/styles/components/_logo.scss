@@ -1,0 +1,38 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+.c-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm;
+  color: $color-header-text;
+  text-decoration: none;
+}
+
+.c-logo:focus-visible {
+  outline: $focus-outline;
+  outline-offset: $focus-offset;
+}
+
+.c-logo__mark {
+  width: $logo-mark-size-mobile;
+  height: $logo-mark-size-mobile;
+
+  @include from-lg {
+    width: $logo-mark-size;
+    height: $logo-mark-size;
+  }
+}
+
+.c-logo__text {
+  font-family: $font-family-heading;
+  font-size: $font-size-logo-mobile;
+  font-weight: $font-weight-semibold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-heading;
+  white-space: nowrap;
+
+  @include from-lg {
+    font-size: $font-size-logo;
+  }
+}

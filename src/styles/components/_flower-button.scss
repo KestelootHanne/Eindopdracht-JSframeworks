@@ -1,0 +1,80 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// de knop zelf is doorzichtig: de groene achtergrond zit op __label,
+// zo kan de bloem er (in de DOM ervoor) achter verstopt zitten
+.c-flower-button {
+  position: relative;
+  height: $flower-button-height;
+  padding: 0;
+  color: $color-accent-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: $border-radius-round;
+}
+
+.c-flower-button:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+.c-flower-button__label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding-inline: $flower-button-padding-inline-mobile;
+
+  @include from-lg {
+    padding-inline: $flower-button-padding-inline;
+  }
+  white-space: nowrap;
+  background-color: $color-accent;
+  border-radius: $border-radius-round;
+}
+
+// bloem (groen met beige hart, Figma "2 active"): in rust klein achter de knop,
+// bij hover draait ze linksboven tevoorschijn, de knop zelf blijft groen
+.c-flower-button__flower {
+  position: absolute;
+  top: $flower-button-flower-top;
+  left: $flower-button-flower-left;
+  width: $flower-button-flower-width;
+  height: $flower-button-flower-height;
+  transform: $flower-button-hidden;
+  transition: transform $transition-flower;
+}
+
+.c-flower-button__petals {
+  width: 100%;
+  height: 100%;
+}
+
+.c-flower-button__center {
+  position: absolute;
+  top: $flower-button-center-top;
+  left: $flower-button-center-left;
+  width: $flower-button-center-width;
+  height: auto;
+}
+
+.c-flower-button:hover:not(:disabled) .c-flower-button__flower,
+.c-flower-button:focus-visible .c-flower-button__flower {
+  transform: rotate($flower-button-rotate);
+}
+
+.c-flower-button:disabled {
+  cursor: not-allowed;
+  opacity: $opacity-disabled;
+}
+
+// geen draaiende bloem voor wie minder beweging wil
+@media (prefers-reduced-motion: reduce) {
+  .c-flower-button__flower {
+    transition: none;
+  }
+}

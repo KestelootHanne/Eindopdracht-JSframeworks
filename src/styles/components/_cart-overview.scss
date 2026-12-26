@@ -1,0 +1,45 @@
+@use '../settings/variables' as *;
+
+.c-cart-overview__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-sm $spacing-md;
+}
+
+.c-cart-overview__continue {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  color: inherit;
+  text-decoration: none;
+}
+
+.c-cart-overview__continue:hover {
+  text-decoration: underline;
+}
+
+.c-cart-overview__continue:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// beige lijn boven elk item (Figma "Divider"), 20px boven en onder de lijn
+.c-cart-overview__items {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.c-cart-overview__items > * {
+  padding-top: $spacing-lg;
+  border-top: 1px solid $color-divider;
+}
+
+// zelfde lijn en ruimte als een item, zodat de kaart niet verspringt
+.c-cart-overview__empty {
+  padding-top: $spacing-lg;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  border-top: 1px solid $color-divider;
+}

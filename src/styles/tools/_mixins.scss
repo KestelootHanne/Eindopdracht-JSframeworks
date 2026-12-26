@@ -1,0 +1,7 @@
+@use '../settings/variables' as *;
+
+@mixin from-lg {
+  @media (min-width: $breakpoint-lg) {
+    @content;
+  }
+}

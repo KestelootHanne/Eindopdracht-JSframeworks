@@ -1,0 +1,44 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// winkelmandje/betaalpagina: banner bovenaan, daaronder de items en het formulier
+.c-cart-page {
+  flex-grow: 1;
+  padding-block: $cart-padding-block-mobile;
+  color: $color-text;
+
+  @include from-lg {
+    padding-block: $cart-padding-top $cart-padding-bottom;
+  }
+}
+
+// broodkruimels boven de banner, zelfde ruimte als op de detailpagina
+.c-cart-page__breadcrumb {
+  margin-bottom: $detail-breadcrumb-gap-mobile;
+
+  @include from-lg {
+    margin-bottom: $detail-breadcrumb-gap;
+  }
+}
+
+// mobiel: alles onder elkaar
+// desktop: stappen links (748px), overzicht rechts (440px), zoals Figma "Columns"
+.c-cart-page__columns {
+  display: grid;
+  gap: $cart-section-gap;
+  margin-top: $cart-banner-gap;
+
+  @include from-lg {
+    grid-template-columns: minmax(0, $cart-main-width) minmax(0, $cart-summary-width);
+    justify-content: space-between;
+    column-gap: $cart-column-gap;
+    align-items: start;
+  }
+}
+
+// de stappen (winkelmandje, contact, adres, betaling) onder elkaar met 32px ertussen
+.c-cart-page__main {
+  display: flex;
+  flex-direction: column;
+  gap: $cart-section-gap;
+}

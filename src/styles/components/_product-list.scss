@@ -1,0 +1,21 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// raster met kaarten van vaste breedte: 1 kolom op mobiel, 4 op desktop
+// de kaarten schuiven met een negatieve margin in elkaar (zoals in Figma),
+// de padding onderaan geeft de laatste rij weer zijn volle hoogte
+.c-product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, $card-width);
+  justify-content: center;
+  column-gap: $card-column-gap;
+  padding-bottom: $card-overlap;
+
+  @include from-lg {
+    justify-content: space-between;
+  }
+}
+
+.c-product-list__item {
+  margin-bottom: -$card-overlap;
+}

@@ -1,0 +1,58 @@
+@use '../settings/variables' as *;
+
+.c-price-range {
+  display: flex;
+  flex-direction: column;
+  gap: $price-range-gap;
+  width: $price-range-width;
+  color: $color-text;
+}
+
+.c-price-range__labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  white-space: nowrap;
+}
+
+// beige balk = volledige prijsrange, bruine balk = gekozen stuk
+.c-price-range__track {
+  position: relative;
+  height: $price-range-track-height;
+}
+
+.c-price-range__track::before,
+.c-price-range__selected {
+  position: absolute;
+  top: $price-range-bar-top;
+  height: $price-range-bar-height;
+  border-radius: $price-range-bar-radius;
+}
+
+.c-price-range__track::before {
+  content: '';
+  inset-inline: 0;
+  background-color: $color-range-track;
+}
+
+.c-price-range__selected {
+  left: $price-range-selected-left;
+  width: $price-range-selected-width;
+  background-color: $color-range-selected;
+}
+
+.c-price-range__handle {
+  position: absolute;
+  top: 0;
+  width: $price-range-handle-size;
+  height: $price-range-handle-size;
+}
+
+.c-price-range__handle--min {
+  left: $price-range-handle-min-left;
+}
+
+.c-price-range__handle--max {
+  left: $price-range-handle-max-left;
+}

@@ -1,0 +1,44 @@
+@use '../settings/variables' as *;
+
+// knoppen hebben zelf padding (groter klikvlak), daarom is de rand-padding kleiner dan in Figma
+.c-quantity-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm-plus;
+  padding: $spacing-badge-inline $spacing-sm-plus;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  border: $border-width-outline solid $color-text;
+  border-radius: $border-radius-round;
+}
+
+.c-quantity-stepper--compact {
+  gap: $spacing-xs;
+  padding: $spacing-sm;
+}
+
+.c-quantity-stepper__button {
+  padding: 0 $spacing-sm;
+  color: inherit;
+  line-height: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: $border-radius-round;
+}
+
+.c-quantity-stepper__button:disabled {
+  cursor: not-allowed;
+  opacity: $opacity-disabled;
+}
+
+.c-quantity-stepper__button:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// vaste breedte zodat de knoppen niet verschuiven bij 9 → 10
+.c-quantity-stepper__amount {
+  min-width: 2ch;
+  text-align: center;
+}

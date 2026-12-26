@@ -1,0 +1,26 @@
+@use '../settings/variables' as *;
+
+.c-sort-select {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm;
+  padding: $spacing-sm $spacing-md $spacing-sm $spacing-lg;
+  color: $color-text;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  white-space: nowrap;
+  cursor: pointer;
+  background-color: transparent;
+  border: $border-width-outline solid $color-text;
+  border-radius: $border-radius-round;
+}
+
+.c-sort-select:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+.c-sort-select__icon {
+  width: $icon-size-sm;
+  height: $icon-size-sm;
+}

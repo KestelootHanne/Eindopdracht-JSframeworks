@@ -1,0 +1,168 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+.c-order-summary {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-order-summary__title {
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-weight: $font-weight-regular;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+}
+
+// --- items: foto van 48px, naam + opties, prijs rechts ---
+.c-order-summary__items {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.c-order-summary__item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-sm-plus;
+}
+
+.c-order-summary__thumbnail {
+  flex-shrink: 0;
+  width: $summary-thumbnail-size;
+  height: auto;
+}
+
+// echte foto: rond met een bruine ring, zoals het lege bolletje
+.c-order-summary__thumbnail--photo {
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: $border-width-outline solid $color-text;
+  border-radius: $border-radius-round;
+}
+
+.c-order-summary__item-text {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: $spacing-price-gap;
+  min-width: 0;
+}
+
+// --- beige lijn boven de kortingscode, de bedragen en het totaal (Figma "Divider") ---
+.c-order-summary__promo,
+.c-order-summary__lines,
+.c-order-summary__total {
+  padding-top: $spacing-lg;
+  border-top: 1px solid $color-divider;
+}
+
+// --- kortingscode ---
+.c-order-summary__promo {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.c-order-summary__promo-input,
+.c-order-summary__promo-button {
+  padding: $spacing-sm-plus $spacing-md;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  color: $color-text;
+  border-radius: $input-radius;
+}
+
+.c-order-summary__promo-input {
+  flex-grow: 1;
+  min-width: 0;
+  background-color: $color-checkout-card-background;
+  border: $border-width-outline solid $color-input-border;
+}
+
+.c-order-summary__promo-input::placeholder {
+  color: $color-text;
+  opacity: $opacity-placeholder;
+}
+
+.c-order-summary__promo-button {
+  flex-shrink: 0;
+  padding-inline: $spacing-lg;
+  cursor: pointer;
+  background: none;
+  border: $border-width-outline solid $color-text;
+  transition: background-color $transition-base;
+}
+
+.c-order-summary__promo-button:hover {
+  background-color: $color-option-selected;
+}
+
+.c-order-summary__promo-input:focus-visible,
+.c-order-summary__promo-button:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// --- subtotaal en levering ---
+.c-order-summary__lines {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  margin: 0;
+}
+
+.c-order-summary__line {
+  display: flex;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.c-order-summary__line dd {
+  margin: 0;
+}
+
+// --- totaal: "Total" en het grote groene bedrag op dezelfde onderlijn ---
+.c-order-summary__total {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: $spacing-sm $spacing-md;
+}
+
+.c-order-summary__total-label {
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+}
+
+.c-order-summary__total-price {
+  font-family: $font-family-heading;
+  font-size: $font-size-h2-mobile;
+  font-weight: $font-weight-semibold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-heading;
+  color: $color-accent;
+
+  @include from-lg {
+    font-size: $font-size-h2;
+  }
+}
+
+// --- voorwaarden ---
+.c-order-summary__terms {
+  display: flex;
+  align-items: flex-start;
+  gap: $spacing-sm-plus;
+  cursor: pointer;
+}
+
+// de knop over de volle breedte van de kaart
+.c-order-summary__order {
+  width: 100%;
+}
+
+.c-order-summary__reassurance {
+  text-align: center;
+}

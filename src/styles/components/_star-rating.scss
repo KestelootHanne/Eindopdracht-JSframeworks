@@ -1,0 +1,15 @@
+@use '../settings/variables' as *;
+
+.c-star-rating {
+  display: flex;
+  align-items: center;
+  gap: $spacing-star-gap;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  white-space: nowrap;
+}
+
+.c-star-rating__icon {
+  width: $star-size;
+  height: $star-size;
+}

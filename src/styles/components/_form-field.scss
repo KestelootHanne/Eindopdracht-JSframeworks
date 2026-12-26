@@ -1,0 +1,54 @@
+@use '../settings/variables' as *;
+
+.c-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: $field-gap;
+  min-width: 0;
+}
+
+.c-form-field__label {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-form-field__input {
+  width: 100%;
+  padding: $input-padding;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  color: $color-text;
+  background-color: $color-input-background;
+  border: $border-width-outline solid $color-input-border;
+  border-radius: $input-radius;
+}
+
+.c-form-field__input::placeholder {
+  color: $color-text;
+  opacity: $opacity-placeholder;
+}
+
+.c-form-field__input:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// fout: dikkere oranje rand (Figma: 2px, het veld wordt 1px hoger)
+.c-form-field--error .c-form-field__input {
+  border: $border-width-error solid $color-error;
+}
+
+.c-form-field__error {
+  display: flex;
+  align-items: center;
+  gap: $field-gap;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  color: $color-error;
+}
+
+.c-form-field__error-dot {
+  flex-shrink: 0;
+  width: $error-dot-size;
+  height: $error-dot-size;
+}

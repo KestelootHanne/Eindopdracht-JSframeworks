@@ -64,20 +64,29 @@ $toggle-bar-height: 2px;
 $hero-content-width: 39.375rem;
 $hero-padding-top: 0.5625rem;
 $hero-min-height: min(45.5vw, 40.9375rem);
-$hero-waves-width: min(68vw, 61.1875rem);
-$hero-waves-left: max(-4.72vw, -4.25rem);
+// golven: één golf-periode (351px) herhaald, eerste top op 70px van links zoals in Figma
+$hero-waves-height: min(28.68vw, 25.8125rem);
+$hero-waves-left: max(-19.48vw, -17.53rem);
 $hero-waves-bottom: min(1.32vw, 1.1875rem);
-$hero-record-width: min(55.63vw, 50.0625rem);
-$hero-record-right: max(-11.32vw, -10.1875rem);
-$hero-record-bottom: max(-16.53vw, -14.875rem);
+$hero-turntable-width: min(55.63vw, 50.0625rem);
+$hero-turntable-right: max(-11.32vw, -10.1875rem);
+$hero-turntable-bottom: max(-16.53vw, -14.875rem);
+// naald binnen de plaat (Figma-positie in % van de plaat: 495 / 122 / 222 op 801)
+$hero-needle-left: 61.8%;
+$hero-needle-top: 15.23%;
+$hero-needle-width: 27.72%;
+// draaipunt = midden van de plaat, uitgedrukt t.o.v. de naald zelf
+$hero-needle-origin: -42.57% 142.09%;
 // mobiel: tekst boven, patroon eronder
-$hero-art-space-mobile: 52vw;
-$hero-waves-width-mobile: 110vw;
-$hero-waves-left-mobile: -10vw;
+$hero-art-space-mobile: 55vw;
+$hero-waves-height-mobile: 46.4vw;
+$hero-waves-left-mobile: -33.9vw;
 $hero-waves-bottom-mobile: 2vw;
-$hero-record-width-mobile: 75vw;
-$hero-record-right-mobile: -30vw;
-$hero-record-bottom-mobile: -25vw;
+$hero-turntable-width-mobile: 70vw;
+$hero-turntable-right-mobile: -22vw;
+$hero-turntable-bottom-mobile: -18vw;
+// naald draait naar boven over de plaat zodat hij altijd in beeld blijft
+$hero-needle-rotate-mobile: -28deg;
 
 // Motion
 $transition-base: 0.2s ease;

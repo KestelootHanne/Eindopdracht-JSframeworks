@@ -15,36 +15,54 @@
   }
 }
 
-.c-hero__waves,
-.c-hero__record {
-  position: absolute;
-  max-width: none; // reset zet max-width: 100%, de patronen moeten buiten de hero kunnen
-  height: auto;
-}
-
-// golven: links uitlopend, net boven de onderkant
+// golven: lange strook over de hele breedte, loopt door tot onder de plaat
 .c-hero__waves {
+  position: absolute;
   bottom: $hero-waves-bottom-mobile;
   left: $hero-waves-left-mobile;
-  width: $hero-waves-width-mobile;
+  width: auto;
+  max-width: none; // reset zet max-width: 100%, de golven zijn breder dan het scherm
+  height: $hero-waves-height-mobile;
 
   @include from-lg {
     bottom: $hero-waves-bottom;
     left: $hero-waves-left;
-    width: $hero-waves-width;
+    height: $hero-waves-height;
   }
 }
 
-// plaat: valt rechts en onderaan buiten de hero (overflow: hidden)
-.c-hero__record {
-  right: $hero-record-right-mobile;
-  bottom: $hero-record-bottom-mobile;
-  width: $hero-record-width-mobile;
+// plaat + naald: valt rechts en onderaan buiten de hero (overflow: hidden)
+.c-hero__turntable {
+  position: absolute;
+  right: $hero-turntable-right-mobile;
+  bottom: $hero-turntable-bottom-mobile;
+  width: $hero-turntable-width-mobile;
 
   @include from-lg {
-    right: $hero-record-right;
-    bottom: $hero-record-bottom;
-    width: $hero-record-width;
+    right: $hero-turntable-right;
+    bottom: $hero-turntable-bottom;
+    width: $hero-turntable-width;
+  }
+}
+
+.c-hero__record {
+  width: 100%;
+  height: auto;
+}
+
+// naald: op mobiel rond het midden van de plaat naar boven gedraaid,
+// op desktop exact op de Figma-positie
+.c-hero__needle {
+  position: absolute;
+  top: $hero-needle-top;
+  left: $hero-needle-left;
+  width: $hero-needle-width;
+  height: auto;
+  transform: rotate($hero-needle-rotate-mobile);
+  transform-origin: $hero-needle-origin;
+
+  @include from-lg {
+    transform: none;
   }
 }
 

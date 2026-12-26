@@ -150,7 +150,10 @@ $swatch-dot-size-large: 2rem;
 $swatch-ring-inset: 0.0833rem;
 
 // Detailpagina (Figma "Product": 1236px breed, foto 520px, 64px tussenruimte)
-$detail-padding-top: 5.9375rem;
+// 40px boven de breadcrumb, daarna 40px tot het product
+$detail-padding-top: 2.5rem;
+$detail-breadcrumb-gap: 2.5rem;
+$detail-breadcrumb-gap-mobile: 1.5rem;
 $detail-padding-bottom: 6rem;
 $detail-padding-block-mobile: 2rem;
 $detail-art-space-mobile: 10rem;
@@ -174,6 +177,13 @@ $spacing-badge-inline: 0.625rem;
 $spacing-tag-inline: 0.75rem;
 $spacing-option-block: 0.875rem;
 $spacing-price-gap: 0.125rem;
+
+// Specs (Figma "Specs": rijen met 10px onder de tekst, formaten 6 x 14px padding)
+$color-specs-line: $color-beige;
+$specs-table-width: 23.0833rem;
+$spacing-specs-row: 0.625rem;
+$spacing-format-block: 0.375rem;
+$spacing-format-inline: 0.875rem;
 
 // Galerij: ringen 580px rond een foto van 520 x 522px (30px rand)
 $gallery-mobile-width: 89.66%; // 520 / 580: ringen passen net binnen het scherm

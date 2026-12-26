@@ -31,6 +31,8 @@
 @use 'components/care-bundle';
 @use 'components/quantity-stepper';
 @use 'components/flower-button';
+@use 'components/product-specs';
+@use 'components/breadcrumb';
 
 // Utilities
 @use 'utilities/visually-hidden';

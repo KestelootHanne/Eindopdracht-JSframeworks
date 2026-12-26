@@ -15,6 +15,18 @@
   }
 }
 
+// Figma "Breadcrumb": 40px boven het product, op mobiel iets minder
+// z-index: de links blijven klikbaar, ook als de ringen van de galerij er net tegen komen
+.c-product-detail__breadcrumb {
+  position: relative;
+  z-index: 1;
+  margin-bottom: $detail-breadcrumb-gap-mobile;
+
+  @include from-lg {
+    margin-bottom: $detail-breadcrumb-gap;
+  }
+}
+
 // mobiel: alles onder elkaar, desktop: foto links (520px) en info rechts
 .c-product-detail__inner {
   display: flex;
@@ -24,9 +36,15 @@
   @include from-lg {
     display: grid;
     grid-template-columns: minmax(0, $detail-gallery-width) minmax(0, 1fr);
-    gap: $detail-column-gap;
+    gap: $detail-stack-gap $detail-column-gap;
     align-items: start;
   }
+}
+
+// specs onder foto én info: over beide kolommen (Figma "Specs", 40px onder het product)
+.c-product-detail__specs {
+  position: relative;
+  grid-column: 1 / -1;
 }
 
 // mobiel staat de media-kolom niet "relative",

@@ -9,6 +9,8 @@ import CartridgeOptions from '../components/CartridgeOptions.vue'
 import CareBundle from '../components/CareBundle.vue'
 import QuantityStepper from '../components/QuantityStepper.vue'
 import FlowerButton from '../components/FlowerButton.vue'
+import ProductSpecs from '../components/ProductSpecs.vue'
+import BreadcrumbNav from '../components/BreadcrumbNav.vue'
 import turntables from '../assets/turntables.json'
 import placeholderPhoto from '../assets/images/turntable-placeholder.png'
 import flowerBig from '../assets/patterns/detail-flower.svg'
@@ -65,6 +67,20 @@ const shortName = computed(() => getShortName(product.value.name))
 const subtitle = computed(() => {
   const type = getProductType(product.value.name)
   return type ? `${type} by ${product.value.manufacturer}` : `By ${product.value.manufacturer}`
+})
+
+// broodkruimels: Shop / categorie / productnaam
+// de laatste categorie is de meest specifieke (bv. ["Audio", "Turntables"] geeft "Turntables")
+const shopLink = { name: 'home', hash: '#shop' }
+const breadcrumbs = computed(() => {
+  if (!product.value) {
+    return [{ label: 'Shop', to: shopLink }, { label: 'Not found' }]
+  }
+  return [
+    { label: 'Shop', to: shopLink },
+    { label: product.value.categories.at(-1), to: shopLink },
+    { label: shortName.value },
+  ]
 })
 
 // voorlopig één foto voor alles, de imageHints dienen als alt-tekst
@@ -146,6 +162,8 @@ function addToCart() {
 
 <template>
   <main class="c-product-detail">
+    <BreadcrumbNav class="o-container c-product-detail__breadcrumb" :items="breadcrumbs" />
+
     <!-- sku bestaat niet: melding in plaats van een lege pagina -->
     <div v-if="!product" class="o-container c-product-detail__not-found">
       <h1 class="c-product-detail__title">Record player not found</h1>
@@ -257,6 +275,15 @@ function addToCart() {
           </div>
         </dl>
       </div>
+
+      <!-- technische data, features en inhoud van de doos over de volle breedte -->
+      <ProductSpecs
+        class="c-product-detail__specs"
+        :specs="product.technicalData"
+        :features="product.keyFeatures"
+        :formats="product.compatibleFormats"
+        :contents="product.inTheBox"
+      />
     </article>
   </main>
 </template>

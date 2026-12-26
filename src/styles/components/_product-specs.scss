@@ -1,0 +1,90 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// altijd 64px tussen de kolommen (Figma "Specs"), ook als ze op mobiel onder elkaar staan
+// desktop: 3 kolommen naast elkaar, het blok is zo breed als de inhoud en staat in het midden;
+// de tabel houdt de Figma-breedte (369px)
+.c-product-specs {
+  display: flex;
+  flex-direction: column;
+  gap: $detail-column-gap;
+  color: $color-text;
+
+  @include from-lg {
+    display: grid;
+    grid-template-columns: $specs-table-width auto auto;
+    gap: $detail-column-gap;
+    justify-content: center;
+  }
+}
+
+.c-product-specs__column {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.c-product-specs__title {
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-weight: $font-weight-regular;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+}
+
+// tabel met technische data: label links, waarde rechts, beige lijn eronder
+.c-product-specs__table {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin: 0;
+}
+
+.c-product-specs__row {
+  display: flex;
+  justify-content: space-between;
+  gap: $spacing-md;
+  padding-bottom: $spacing-specs-row;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  border-bottom: 1px solid $color-specs-line;
+}
+
+.c-product-specs__row dd {
+  margin: 0;
+  text-align: right;
+}
+
+.c-product-specs__list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.c-product-specs__item {
+  display: flex;
+  align-items: center;
+  gap: $spacing-specs-row;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-product-specs__bullet,
+.c-product-specs__check {
+  flex-shrink: 0;
+}
+
+.c-product-specs__formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.c-product-specs__format {
+  padding: $spacing-format-block $spacing-format-inline;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  white-space: nowrap;
+  border: $border-width-outline solid $color-text;
+  border-radius: $border-radius-round;
+}

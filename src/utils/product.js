@@ -23,6 +23,13 @@ export function getProductType(name) {
   return rest.charAt(0).toUpperCase() + rest.slice(1)
 }
 
+// sleutel uit technicalData als leesbaar label
+// bv. "wowAndFlutter" wordt "Wow and flutter"
+export function getSpecLabel(key) {
+  const words = key.replace(/([A-Z])/g, ' $1').toLowerCase()
+  return words.charAt(0).toUpperCase() + words.slice(1)
+}
+
 // prijs als tekst: hele bedragen zonder decimalen (€379), anders met 2 (€9.90)
 // withDecimals: true geeft altijd 2 decimalen, zoals in de lijst van de bundel (€12.00)
 export function formatPrice(value, withDecimals = false) {

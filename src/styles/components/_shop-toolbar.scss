@@ -1,0 +1,30 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// mobiel: filters boven, prijs en sorteren eronder
+// desktop: alles op één rij (filters links, prijs + sorteren rechts)
+.c-shop-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: $spacing-xl;
+
+  @include from-lg {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.c-shop-toolbar__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm-plus;
+}
+
+.c-shop-toolbar__options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $spacing-xl $spacing-2xl;
+}

@@ -5,4 +5,13 @@ body {
   font-family: $font-family-base;
   font-size: $font-size-base;
   line-height: $line-height-base;
+  color: $color-text;
+  background-color: $color-page-background;
+}
+
+// header - pagina - footer onder elkaar, zodat de footer altijd onderaan staat
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }

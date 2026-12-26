@@ -1,0 +1,29 @@
+@use '../settings/variables' as *;
+
+// knop van 36px met een bolletje van 24px in het midden (zoals in Figma)
+.c-color-swatch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: $swatch-size;
+  height: $swatch-size;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.c-color-swatch:focus-visible {
+  outline: $focus-outline;
+  outline-offset: -$focus-offset;
+  border-radius: $border-radius-round;
+}
+
+// achtergrondkleur komt uit de data (style-binding in ColorSwatch.vue)
+.c-color-swatch__dot {
+  display: block;
+  width: $swatch-dot-size;
+  height: $swatch-dot-size;
+  border: 1px solid $color-swatch-border;
+  border-radius: 50%;
+}

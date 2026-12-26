@@ -4,6 +4,16 @@ $color-beige: #e5d1a4;
 $color-orange-light: #ce793a;
 $color-orange-dark: #b64b12;
 $color-white: #ffffff;
+$color-beige-light: #fbf0d9;
+$color-olive: #937a24;
+
+$color-page-background: $color-beige-light;
+$color-text: $color-brown;
+$color-card-text: $color-white;
+$color-chip-active-text: $color-white;
+$color-range-track: $color-beige;
+$color-range-selected: $color-brown;
+$color-swatch-border: $color-brown;
 
 $color-header-background: $color-brown;
 $color-header-text: $color-beige;
@@ -13,6 +23,8 @@ $color-badge-text: $color-white;
 $color-hero-background: $color-brown;
 $color-hero-title: $color-white;
 $color-hero-text: $color-beige;
+$color-footer-background: $color-brown;
+$color-footer-text: $color-beige;
 
 // Typography
 $font-family-base: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -22,12 +34,17 @@ $font-family-display: 'Pacifico', cursive;
 // 96px op 1440px breed (6.67vw), minstens 48px op mobiel
 $font-size-hero: clamp(3rem, 6.67vw, 6rem);
 $font-weight-regular: 400;
+$font-size-xs: 0.625rem;
 $font-size-sm: 0.8125rem;
 $font-size-base: 1rem;
 $font-size-logo: 2.25rem;
 $font-size-logo-mobile: 1.5rem;
+$font-size-h2: 2.25rem;
+$font-size-h2-mobile: 1.75rem;
+$font-size-h3: 1.5rem;
 $font-weight-semibold: 600;
 $line-height-heading: 1.15;
+$line-height-h3: 1.2;
 $line-height-body: 1.6;
 $line-height-base: 1.5;
 
@@ -35,13 +52,17 @@ $line-height-base: 1.5;
 $spacing-2xs: 0.0625rem;
 $spacing-xs: 0.25rem;
 $spacing-sm: 0.5rem;
+$spacing-sm-plus: 0.75rem;
 $spacing-md: 1rem;
 $spacing-lg: 1.25rem;
 $spacing-xl: 1.5rem;
+$spacing-2xl: 2rem;
 
 // Shape
 $border-radius-round: 999px;
+$border-width-outline: 1.5px;
 $focus-outline: 2px solid $color-beige;
+$focus-outline-dark: 2px solid $color-brown;
 $focus-offset: 2px;
 
 // Sizes
@@ -58,6 +79,51 @@ $badge-padding-inline: 0.375rem;
 $toggle-size: 2.75rem;
 $toggle-bar-width: 1.5rem;
 $toggle-bar-height: 2px;
+// footer: 200px hoog in Figma, op mobiel gewoon padding rond de gestapelde inhoud
+$footer-min-height: 12.5rem;
+$footer-padding-block-mobile: 2.5rem;
+$icon-size-sm: 1rem;
+$icon-size-card: 1.5rem;
+
+// Shop-sectie (Figma "Frame 7": 986px breed, 81px onder de hero, 222px boven de footer)
+$shop-max-width: 61.625rem;
+$shop-padding-top: 5.0625rem;
+$shop-padding-bottom: 13.875rem;
+$shop-padding-block-mobile: 3rem;
+
+// Filters
+$price-range-width: 13.75rem;
+$price-range-gap: 0.625rem;
+$price-range-track-height: 1.25rem;
+$price-range-bar-height: 0.25rem;
+$price-range-bar-top: 0.5rem;
+$price-range-bar-radius: 2px;
+$price-range-selected-left: 1.25rem;
+$price-range-selected-width: 10rem;
+$price-range-handle-size: 1.25rem;
+$price-range-handle-min-left: 0.625rem;
+$price-range-handle-max-left: 11.25rem;
+
+// Productkaart (Figma "Card": 223 x 449px)
+$card-width: 13.95rem;
+$card-height: 28.044rem;
+$card-photo-height: 14rem;
+$card-shape-top: 9.467rem;
+$card-shape-height: 18.577rem;
+$card-content-top: 10.106rem;
+$card-content-left: 1.9225rem;
+$card-content-right: 0.711rem;
+$card-content-gap: 1.8125rem;
+$card-info-gap: 0.1875rem;
+$card-name-height: 1.6875rem;
+$card-slogan-height: 2.875rem;
+$card-price-width: 2.25rem;
+$card-actions-gap: 0.5625rem;
+// kaarten in dezelfde kolom schuiven 117px in elkaar (de foto naast het staartje erboven)
+$card-overlap: 7.3125rem;
+$card-column-gap: 1.9375rem;
+$swatch-size: 2.25rem;
+$swatch-dot-size: 1.5rem;
 
 // Hero (Figma "header", 1440 x 775 min de 120px navigatie = 655px hoog)
 // desktop: vw-waarde = Figma-px / 1440, gemaximeerd op de Figma-px

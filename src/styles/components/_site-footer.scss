@@ -1,0 +1,65 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// margin-top: auto duwt de footer naar onder op korte pagina's (#app is een flex-kolom)
+.c-site-footer {
+  margin-top: auto;
+  padding-block: $footer-padding-block-mobile;
+  color: $color-footer-text;
+  background-color: $color-footer-background;
+
+  @include from-lg {
+    padding-block: 0;
+  }
+}
+
+// mobiel: alles onder elkaar en gecentreerd
+// desktop: logo links, links in het midden, garantie-info rechts (zoals in Figma)
+.c-site-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-xl;
+  text-align: center;
+
+  @include from-lg {
+    flex-direction: row;
+    justify-content: space-between;
+    min-height: $footer-min-height;
+    text-align: left;
+  }
+}
+
+.c-site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $spacing-sm $spacing-lg;
+
+  @include from-lg {
+    gap: $spacing-2xl;
+  }
+}
+
+.c-site-footer__link {
+  display: block;
+  padding-block: $spacing-xs;
+  color: $color-footer-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  text-decoration: none;
+}
+
+.c-site-footer__link:hover {
+  text-decoration: underline;
+}
+
+.c-site-footer__link:focus-visible {
+  outline: $focus-outline;
+  outline-offset: $focus-offset;
+}
+
+.c-site-footer__legal {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}

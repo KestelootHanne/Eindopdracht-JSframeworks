@@ -1,0 +1,48 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+.c-shop {
+  padding-block: $shop-padding-block-mobile;
+  color: $color-text;
+
+  @include from-lg {
+    padding-block: $shop-padding-top $shop-padding-bottom;
+  }
+}
+
+// smaller dan de header/footer-container, zoals in Figma (986px)
+.c-shop__inner {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+  width: min(100% - #{$container-gutter * 2}, $shop-max-width);
+  margin-inline: auto;
+}
+
+.c-shop__header {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.c-shop__title {
+  font-family: $font-family-heading;
+  font-size: $font-size-h2-mobile;
+  font-weight: $font-weight-semibold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-heading;
+
+  @include from-lg {
+    font-size: $font-size-h2;
+  }
+}
+
+.c-shop__intro {
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-shop__count {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}

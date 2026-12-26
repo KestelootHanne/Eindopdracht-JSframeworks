@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { RouterLink } from 'vue-router'
 import ColorSwatch from './ColorSwatch.vue'
+import { getShortName } from '../utils/product.js'
 import cardShape from '../assets/patterns/card-shape.svg'
 import placeholderPhoto from '../assets/images/turntable-placeholder.png'
 import heartIcon from '../assets/icons/heart-orange.svg'
@@ -15,14 +16,8 @@ const props = defineProps({
   },
 })
 
-// korte naam zoals in Figma: alles tot en met de modelcode
-// bv. "Groove VX-30 Belt Drive Turntable" wordt "Groove VX-30"
-const shortName = computed(() => {
-  const words = props.product.name.split(' ')
-  const modelIndex = words.findIndex((word) => /\d/.test(word))
-  if (modelIndex === -1) return props.product.name
-  return words.slice(0, modelIndex + 1).join(' ')
-})
+// korte naam zoals in Figma, bv. "Groove VX-30" (zie utils/product.js)
+const shortName = computed(() => getShortName(props.product.name))
 </script>
 
 <template>

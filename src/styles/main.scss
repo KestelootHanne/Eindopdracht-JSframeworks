@@ -22,3 +22,15 @@
 @use 'components/product-list';
 @use 'components/product-card';
 @use 'components/color-swatch';
+@use 'components/product-detail';
+@use 'components/product-gallery';
+@use 'components/stock-badge';
+@use 'components/star-rating';
+@use 'components/finish-picker';
+@use 'components/cartridge-options';
+@use 'components/care-bundle';
+@use 'components/quantity-stepper';
+@use 'components/flower-button';
+
+// Utilities
+@use 'utilities/visually-hidden';

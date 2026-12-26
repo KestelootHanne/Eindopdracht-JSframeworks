@@ -1,0 +1,89 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// mobiel: iets smaller dan het scherm, zodat de ringen rond de foto nog passen
+.c-product-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $gallery-gap;
+  width: $gallery-mobile-width;
+  max-width: $detail-gallery-width;
+  margin-inline: auto;
+
+  @include from-lg {
+    width: 100%;
+  }
+}
+
+.c-product-gallery__stage {
+  position: relative;
+  width: 100%;
+}
+
+// ringen 30px groter dan de foto aan elke kant (in %, zo schalen ze mee)
+.c-product-gallery__halo {
+  position: absolute;
+  top: $gallery-halo-offset-y;
+  left: $gallery-halo-offset-x;
+  width: $gallery-halo-width;
+  max-width: none;
+  height: auto;
+}
+
+// border-radius + object-fit: ook rechthoekige foto's worden later een cirkel
+.c-product-gallery__photo {
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 520 / 522;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.c-product-gallery__thumbnails {
+  display: flex;
+  gap: $spacing-md;
+}
+
+.c-product-gallery__thumbnail {
+  position: relative;
+  display: block;
+  width: $gallery-thumb-size-mobile;
+  height: $gallery-thumb-size-mobile;
+  padding: $gallery-thumb-inset;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  border-radius: 50%;
+
+  @include from-lg {
+    width: $gallery-thumb-size;
+    height: $gallery-thumb-size;
+  }
+}
+
+.c-product-gallery__thumbnail:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+.c-product-gallery__thumbnail-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: opacity $transition-base;
+}
+
+.c-product-gallery__thumbnail:hover .c-product-gallery__thumbnail-photo {
+  opacity: 0.85;
+}
+
+// bruine ring rond de gekozen foto (Figma "Ring")
+.c-product-gallery__ring {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}

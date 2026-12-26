@@ -1,8 +1,12 @@
 @use '../settings/variables' as *;
 @use '../tools/mixins' as *;
 
+// overflow: hidden knipt de ringen af aan de linkerrand en tegen de footer
+// mobiel: extra ruimte onderaan zodat de ringen niet achter de kaarten verdwijnen
 .c-shop {
-  padding-block: $shop-padding-block-mobile;
+  position: relative;
+  overflow: hidden;
+  padding-block: $shop-padding-block-mobile $shop-art-space-mobile;
   color: $color-text;
 
   @include from-lg {
@@ -10,8 +14,26 @@
   }
 }
 
+// ringen hangen aan de onderkant, zo blijven ze tegen de footer
+// ook als de filters de lijst korter of langer maken
+.c-shop__rings {
+  position: absolute;
+  bottom: $shop-rings-bottom-mobile;
+  left: $shop-rings-left-mobile;
+  width: $shop-rings-width-mobile;
+  height: auto;
+
+  @include from-lg {
+    bottom: $shop-rings-bottom;
+    left: $shop-rings-left;
+    width: $shop-rings-width;
+  }
+}
+
 // smaller dan de header/footer-container, zoals in Figma (986px)
+// position: relative zodat de kaarten boven de ringen liggen
 .c-shop__inner {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: $spacing-xl;

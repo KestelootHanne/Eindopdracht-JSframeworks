@@ -1,0 +1,212 @@
+@use '../settings/variables' as *;
+@use '../tools/mixins' as *;
+
+// overflow: hidden knipt de ringen en bloemen af aan de rand van het scherm
+// mobiel: extra ruimte onderaan voor de bloemen
+.c-product-detail {
+  position: relative;
+  flex-grow: 1;
+  overflow: hidden;
+  padding-block: $detail-padding-block-mobile $detail-art-space-mobile;
+  color: $color-text;
+
+  @include from-lg {
+    padding-block: $detail-padding-top $detail-padding-bottom;
+  }
+}
+
+// mobiel: alles onder elkaar, desktop: foto links (520px) en info rechts
+.c-product-detail__inner {
+  display: flex;
+  flex-direction: column;
+  gap: $detail-stack-gap;
+
+  @include from-lg {
+    display: grid;
+    grid-template-columns: minmax(0, $detail-gallery-width) minmax(0, 1fr);
+    gap: $detail-column-gap;
+    align-items: start;
+  }
+}
+
+// mobiel staat de media-kolom niet "relative",
+// zo hangen de bloemen onderaan de hele pagina in plaats van onder de foto
+.c-product-detail__media {
+  @include from-lg {
+    position: relative;
+    min-height: $detail-media-min-height;
+  }
+}
+
+.c-product-detail__flowers {
+  position: absolute;
+  bottom: $detail-flowers-bottom-mobile;
+  left: $detail-flowers-left-mobile;
+  width: $detail-flowers-width-mobile;
+
+  @include from-lg {
+    top: $detail-flowers-top;
+    bottom: auto;
+    left: $detail-flowers-left;
+    width: $detail-flowers-width;
+  }
+}
+
+.c-product-detail__flower {
+  width: 100%;
+  height: auto;
+}
+
+.c-product-detail__flower-small {
+  position: absolute;
+  top: $detail-flower-small-top;
+  left: $detail-flower-small-left;
+  width: $detail-flower-small-width;
+  height: auto;
+  transform: rotate($detail-flower-small-rotate);
+}
+
+// info ligt boven de bloemen
+.c-product-detail__info {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+  min-width: 0;
+}
+
+.c-product-detail__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.c-product-detail__tag {
+  padding: $spacing-xs $spacing-tag-inline;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  white-space: nowrap;
+  border: 1px solid $color-text;
+  border-radius: $border-radius-round;
+}
+
+.c-product-detail__title-block {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+}
+
+.c-product-detail__title {
+  font-family: $font-family-heading;
+  font-size: $font-size-h1-mobile;
+  font-weight: $font-weight-bold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h1;
+
+  @include from-lg {
+    font-size: $font-size-h1;
+  }
+}
+
+.c-product-detail__subtitle,
+.c-product-detail__about {
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-product-detail__small {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-product-detail__rating-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $spacing-sm $spacing-md;
+}
+
+.c-product-detail__slogan {
+  font-family: $font-family-heading;
+  font-size: $font-size-h3;
+  font-weight: $font-weight-regular;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-h3;
+}
+
+.c-product-detail__price {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-price-gap;
+}
+
+.c-product-detail__price-total {
+  color: $color-accent;
+  font-family: $font-family-heading;
+  font-size: $font-size-h2;
+  font-weight: $font-weight-semibold;
+  font-variation-settings: $font-variation-heading;
+  line-height: $line-height-heading;
+}
+
+.c-product-detail__buy-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $spacing-md;
+}
+
+// mobiel: de knop rekt mee, zo blijft het hartje ernaast staan
+// (past de prijs niet, dan schuift de knop met het hartje naar een eigen regel)
+.c-product-detail__buy-row .c-flower-button {
+  flex: 1 1 auto;
+
+  @include from-lg {
+    flex: none;
+  }
+}
+
+.c-product-detail__favorite {
+  flex-shrink: 0;
+  display: block;
+  width: $icon-size-favorite;
+  height: $icon-size-favorite;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.c-product-detail__favorite:focus-visible,
+.c-product-detail__back:focus-visible {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// levering, garantie en retour naast elkaar, op smalle schermen onder elkaar
+.c-product-detail__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-md $spacing-2xl;
+  margin: 0;
+  padding-top: $spacing-lg;
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+  border-top: 1px solid $color-text;
+}
+
+.c-product-detail__facts dd {
+  margin: 0;
+}
+
+.c-product-detail__not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: $spacing-md;
+}
+
+.c-product-detail__back {
+  color: inherit;
+  font-size: $font-size-sm;
+}

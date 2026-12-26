@@ -1,0 +1,18 @@
+@use '../settings/variables' as *;
+
+.c-stock-badge {
+  display: inline-block;
+  padding: $spacing-badge-block $spacing-badge-inline;
+  color: $color-text;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  white-space: nowrap;
+  background-color: $color-badge-soft;
+  border-radius: $border-radius-round;
+}
+
+// oranje: bijna of helemaal uitverkocht
+.c-stock-badge--warning {
+  color: $color-badge-text;
+  background-color: $color-badge-warning;
+}

@@ -1,0 +1,90 @@
+@use '../settings/variables' as *;
+
+.c-cartridge-options {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm-plus;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.c-cartridge-options__label {
+  padding: 0;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+// het label is de klikbare kaart rond de verborgen radioknop
+.c-cartridge-options__option {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-option-block $spacing-lg;
+  cursor: pointer;
+  border: $border-width-outline solid $color-text;
+  border-radius: $radius-option;
+  transition: background-color $transition-base;
+}
+
+.c-cartridge-options__option:hover {
+  background-color: $color-link-hover;
+}
+
+// focus via het toetsenbord zit op de verborgen input, dus tonen we die op de kaart
+.c-cartridge-options__option:has(:focus-visible) {
+  outline: $focus-outline-dark;
+  outline-offset: $focus-offset;
+}
+
+// dikkere rand: padding 1px kleiner zodat de kaart niet verspringt bij het kiezen
+.c-cartridge-options__option--selected,
+.c-cartridge-options__option--selected:hover {
+  padding: calc(#{$spacing-option-block} - 1px) calc(#{$spacing-lg} - 1px);
+  background-color: $color-option-selected;
+  border: $border-width-option-selected solid $color-accent;
+}
+
+.c-cartridge-options__option--disabled {
+  cursor: not-allowed;
+  opacity: $opacity-disabled;
+}
+
+.c-cartridge-options__radio {
+  flex-shrink: 0;
+  width: $radio-size;
+  height: $radio-size;
+}
+
+.c-cartridge-options__radio--empty {
+  border: $border-width-checkbox solid $color-text;
+  border-radius: 50%;
+}
+
+.c-cartridge-options__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.c-cartridge-options__name {
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+}
+
+.c-cartridge-options__small {
+  font-size: $font-size-xs;
+  line-height: $line-height-base;
+}
+
+.c-cartridge-options__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: $spacing-xs;
+  font-size: $font-size-sm;
+  line-height: $line-height-body;
+  text-align: right;
+}

@@ -25,6 +25,12 @@ $color-hero-title: $color-white;
 $color-hero-text: $color-beige;
 $color-footer-background: $color-brown;
 $color-footer-text: $color-beige;
+$color-accent: $color-olive;
+$color-accent-text: $color-white;
+$color-badge-soft: $color-beige;
+$color-badge-warning: $color-orange-dark;
+$color-option-selected: $color-beige;
+$color-bundle-background: $color-white;
 
 // Typography
 $font-family-base: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -42,7 +48,11 @@ $font-size-logo-mobile: 1.5rem;
 $font-size-h2: 2.25rem;
 $font-size-h2-mobile: 1.75rem;
 $font-size-h3: 1.5rem;
+$font-size-h1: 3.5rem;
+$font-size-h1-mobile: 2.5rem;
 $font-weight-semibold: 600;
+$font-weight-bold: 700;
+$line-height-h1: 1.05;
 $line-height-heading: 1.15;
 $line-height-h3: 1.2;
 $line-height-body: 1.6;
@@ -90,6 +100,16 @@ $shop-max-width: 61.625rem;
 $shop-padding-top: 5.0625rem;
 $shop-padding-bottom: 13.875rem;
 $shop-padding-block-mobile: 3rem;
+// ringen (Figma "Group 3": 600 x 600, x -324, onderkant 253px onder de footerlijn)
+// desktop: vw-waarde = Figma-px / 1440, gemaximeerd op de Figma-px
+$shop-rings-width: min(41.67vw, 37.5rem);
+$shop-rings-left: max(-22.5vw, -20.25rem);
+$shop-rings-bottom: max(-17.57vw, -15.8125rem);
+// mobiel: zelfde verhoudingen op 288px breed, ~166px zichtbaar
+$shop-rings-width-mobile: 18rem;
+$shop-rings-left-mobile: -9.72rem;
+$shop-rings-bottom-mobile: -7.59rem;
+$shop-art-space-mobile: 11rem;
 
 // Filters
 $price-range-width: 13.75rem;
@@ -124,6 +144,74 @@ $card-overlap: 7.3125rem;
 $card-column-gap: 1.9375rem;
 $swatch-size: 2.25rem;
 $swatch-dot-size: 1.5rem;
+// detailpagina (Figma "Color swatch": 48px, bolletje 32px, ring van 45.3px)
+$swatch-size-large: 3rem;
+$swatch-dot-size-large: 2rem;
+$swatch-ring-inset: 0.0833rem;
+
+// Detailpagina (Figma "Product": 1236px breed, foto 520px, 64px tussenruimte)
+$detail-padding-top: 5.9375rem;
+$detail-padding-bottom: 6rem;
+$detail-padding-block-mobile: 2rem;
+$detail-art-space-mobile: 10rem;
+$detail-gallery-width: 32.5rem;
+$detail-column-gap: 4rem;
+$detail-stack-gap: 2.5rem;
+// foto + bloemen (690px + 416px) zodat de bloemen nooit onder het artikel uitsteken
+$detail-media-min-height: 69.125rem;
+$radius-option: 1rem;
+$border-width-option-selected: 2.5px;
+$border-width-checkbox: 2px;
+$radio-size: 1.25rem;
+$checkbox-size: 1.375rem;
+$checkbox-radius: 0.375rem;
+$icon-size-favorite: 2rem;
+$star-size: 1rem;
+$spacing-star-gap: 0.375rem;
+$spacing-badge-block: 0.25rem;
+$spacing-badge-block-sm: 0.1875rem;
+$spacing-badge-inline: 0.625rem;
+$spacing-tag-inline: 0.75rem;
+$spacing-option-block: 0.875rem;
+$spacing-price-gap: 0.125rem;
+
+// Galerij: ringen 580px rond een foto van 520 x 522px (30px rand)
+$gallery-mobile-width: 89.66%; // 520 / 580: ringen passen net binnen het scherm
+$gallery-gap: 2.25rem;
+$gallery-halo-offset-x: -5.77%;
+$gallery-halo-offset-y: -5.75%;
+$gallery-halo-width: 111.54%;
+$gallery-thumb-size: 6.5rem;
+$gallery-thumb-size-mobile: 5.5rem;
+$gallery-thumb-inset: 0.25rem;
+
+// Bloemen (Figma "Flower": 386px breed, 690px onder de foto, 75px links buiten het raster)
+$detail-flowers-top: 43.125rem;
+$detail-flowers-left: -4.6875rem;
+$detail-flowers-width: 24.125rem;
+$detail-flowers-width-mobile: 12rem;
+$detail-flowers-left-mobile: -2.5rem;
+$detail-flowers-bottom-mobile: -4rem;
+// kleine bloem t.o.v. de grote (in % van de grote bloem)
+$detail-flower-small-left: 88.52%;
+$detail-flower-small-top: 53.7%;
+$detail-flower-small-width: 25.98%;
+$detail-flower-small-rotate: -38.26deg;
+
+// Add to cart (Figma: 40px hoog, bloem 50 x 57px piept linksboven uit bij hover)
+$flower-button-height: 2.5rem;
+$flower-button-padding-inline: 1.75rem;
+$flower-button-padding-inline-mobile: 1rem;
+$flower-button-flower-width: 3.125rem;
+$flower-button-flower-height: 3.5625rem;
+$flower-button-flower-left: -1.2375rem;
+$flower-button-flower-top: -1.11rem;
+$flower-button-center-width: 2.375rem;
+$flower-button-center-left: 0.375rem;
+$flower-button-center-top: 0.5rem;
+$flower-button-rotate: -165.87deg;
+// rustpositie: kleiner en naar het midden geschoven, verstopt achter de knop
+$flower-button-hidden: translate(1.5rem, 0.5rem) scale(0.5);
 
 // Hero (Figma "header", 1440 x 775 min de 120px navigatie = 655px hoog)
 // desktop: vw-waarde = Figma-px / 1440, gemaximeerd op de Figma-px
@@ -156,6 +244,8 @@ $hero-needle-rotate-mobile: -28deg;
 
 // Motion
 $transition-base: 0.2s ease;
+$transition-flower: 0.35s ease;
+$opacity-disabled: 0.45;
 
 // Breakpoints
 $breakpoint-lg: 64rem;

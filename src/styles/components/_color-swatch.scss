@@ -2,6 +2,7 @@
 
 // knop van 36px met een bolletje van 24px in het midden (zoals in Figma)
 .c-color-swatch {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -25,5 +26,29 @@
   width: $swatch-dot-size;
   height: $swatch-dot-size;
   border: 1px solid $color-swatch-border;
+  border-radius: 50%;
+}
+
+// detailpagina: knop van 48px met een bolletje van 32px
+.c-color-swatch--large {
+  width: $swatch-size-large;
+  height: $swatch-size-large;
+}
+
+.c-color-swatch--large:focus-visible {
+  outline: $focus-outline-dark;
+}
+
+.c-color-swatch--large .c-color-swatch__dot {
+  width: $swatch-dot-size-large;
+  height: $swatch-dot-size-large;
+}
+
+// bruine ring rond de gekozen kleur (Figma "Selected ring")
+.c-color-swatch--selected::after {
+  content: '';
+  position: absolute;
+  inset: $swatch-ring-inset;
+  border: 2px solid $color-swatch-border;
   border-radius: 50%;
 }
